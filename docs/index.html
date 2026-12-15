@@ -488,6 +488,30 @@
       if (e.target.dataset.key) selectSample(e.target.dataset.key);
     });
     selectSample(sampleKeys[0]);
+
+    // First-party zero-cookie telemetry (activates automatically once Worker endpoint is configured)
+    (function () {
+      const TELEMETRY_URL = window.__RIGEL_TELEMETRY_URL || '';
+      function track(event, target) {
+        if (!TELEMETRY_URL) return;
+        const refHost = document.referrer ? (function () { try { return new URL(document.referrer).hostname; } catch { return 'other'; } })() : 'direct';
+        fetch(TELEMETRY_URL, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ event, page: 'index.html', target, ref: refHost }),
+          keepalive: true,
+        }).catch(() => {});
+      }
+      track('page_view', 'portal_home');
+      copyBtn.addEventListener('click', () => track('cta_click', 'copy_mcp_config'));
+      document.addEventListener('click', (e) => {
+        const a = e.target.closest && e.target.closest('a[href]');
+        if (!a) return;
+        const href = a.getAttribute('href') || '';
+        if (href.includes('apify.com')) track('cta_click', 'apify_store_link');
+        else if (href.includes('jobs.html')) track('cta_click', 'open_jobs_radar');
+      });
+    })();
   </script>
 </body>
 </html>
