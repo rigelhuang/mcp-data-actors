@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Live AI &amp; Top Tech Jobs &amp; Salary Radar | Daily Direct ATS Feed</title>
+  <meta name="description" content="Daily real-time job and salary feed from OpenAI, Anthropic, Stripe, Vercel, Databricks, Perplexity, ElevenLabs, Linear, and more direct ATS career boards." />
+  <link rel="canonical" href="https://rigelhuang.github.io/mcp-data-actors/jobs.html" />
+  <style>
+    :root {
+      --bg: #0b1020;
+      --surface: #121a2f;
+      --surface-2: #18223d;
+      --border: #263459;
+      --text: #eef2ff;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --green: #34d399;
+      --amber: #fbbf24;
+      --radius: 12px;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      line-height: 1.5;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1180px; margin: 0 auto; padding: 24px 18px 64px; }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { font-weight: 700; font-size: 1.05rem; color: var(--text); }
+    .nav { display: flex; gap: 14px; flex-wrap: wrap; font-size: 0.92rem; }
+    .hero { margin-top: 28px; display: flex; flex-direction: column; gap: 14px; }
+    .hero h1 { margin: 0; font-size: clamp(1.7rem, 3.2vw, 2.4rem); line-height: 1.2; }
+    .hero p { margin: 0; color: var(--muted); max-width: 820px; }
+    .cta-bar { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 4px; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 9px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      cursor: pointer;
+    }
+    .btn-primary { background: var(--accent); color: #061224; border-color: var(--accent); }
+    .btn-green { background: rgba(52, 211, 153, 0.14); color: var(--green); border-color: rgba(52, 211, 153, 0.45); }
+    .stats {
+      margin-top: 22px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 12px;
+    }
+    .stat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+    }
+    .stat-label { font-size: 0.8rem; color: var(--muted); }
+    .stat-val { font-size: 1.45rem; font-weight: 700; margin-top: 4px; color: var(--green); }
+    .partner-grid {
+      margin-top: 22px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 14px;
+    }
+    .partner-card {
+      background: linear-gradient(135deg, rgba(56, 189, 248, 0.08), rgba(52, 211, 153, 0.06));
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: var(--radius);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.16);
+      color: var(--accent);
+      width: fit-content;
+    }
+    .controls {
+      margin-top: 24px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      display: grid;
+      grid-template-columns: 1.5fr 1fr auto auto;
+      gap: 12px;
+      align-items: center;
+    }
+    @media (max-width: 820px) { .controls { grid-template-columns: 1fr; } }
+    input[type="search"], select {
+      width: 100%;
+      padding: 10px 12px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      color: var(--text);
+      font-size: 0.92rem;
+    }
+    .toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.9rem;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+    .jobs-list {
+      margin-top: 18px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+      gap: 14px;
+    }
+    .job-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .job-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 0.82rem; color: var(--muted); }
+    .company-pill { font-weight: 700; color: var(--text); }
+    .job-title { margin: 0; font-size: 1.03rem; font-weight: 600; color: var(--text); }
+    .tags { display: flex; gap: 6px; flex-wrap: wrap; }
+    .pill {
+      font-size: 0.75rem;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--muted);
+    }
+    .pill-remote { color: var(--green); border-color: rgba(52, 211, 153, 0.35); background: rgba(52, 211, 153, 0.1); }
+    .pill-salary { color: var(--amber); border-color: rgba(251, 191, 36, 0.35); background: rgba(251, 191, 36, 0.1); font-family: var(--mono); }
+    .job-foot { display: flex; justify-content: space-between; align-items: center; font-size: 0.82rem; color: var(--muted); padding-top: 6px; border-top: 1px solid var(--border); }
+    .empty { margin-top: 24px; text-align: center; color: var(--muted); padding: 36px; background: var(--surface); border-radius: var(--radius); }
+    footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="./index.html">MCP Data Actors Portal</a>
+      <nav class="nav">
+        <a href="./index.html">MCP Config &amp; Actors</a>
+        <a href="./jobs.html"><strong>Live AI Jobs Radar</strong></a>
+        <a href="https://apify.com/outstanding_jardiniere/ats-career-jobs-scraper" target="_blank" rel="noopener">Apify ATS Actor</a>
+        <a href="https://github.com/rigelhuang/mcp-data-actors" target="_blank" rel="noopener">GitHub Repo</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>Live AI &amp; Top Tech Jobs &amp; Salary Radar</h1>
+      <p>Automated daily direct-ATS feed sourced strictly from public career APIs (Greenhouse, Ashby, Lever) across Anthropic, OpenAI, Stripe, Vercel, Databricks, Perplexity, ElevenLabs, Linear, Figma, Cloudflare, and more. Zero paywalled scraping.</p>
+      <div class="cta-bar">
+        <a class="btn btn-primary" href="./data/ai-tech-jobs-sample.csv" download>Download CSV Feed</a>
+        <a class="btn" href="./data/live-ai-jobs.json" target="_blank" rel="noopener">Raw JSON Endpoint</a>
+        <a class="btn btn-green" href="https://apify.com/outstanding_jardiniere/ats-career-jobs-scraper" target="_blank" rel="noopener">Run Custom ATS Extraction ($0.50 / 1k jobs)</a>
+      </div>
+    </section>
+
+    <section class="stats" id="stats-grid">
+      <div class="stat-card"><div class="stat-label">Tracked Roles (Sampled)</div><div class="stat-val" id="stat-total">--</div></div>
+      <div class="stat-card"><div class="stat-label">Salary Disclosed</div><div class="stat-val" id="stat-salary">--</div></div>
+      <div class="stat-card"><div class="stat-label">Remote-Eligible</div><div class="stat-val" id="stat-remote">--</div></div>
+      <div class="stat-card"><div class="stat-label">Healthy ATS Boards</div><div class="stat-val" id="stat-boards">--</div></div>
+    </section>
+
+    <section class="partner-grid" id="partner-grid"></section>
+
+    <section class="controls">
+      <input type="search" id="search-input" placeholder="Search role, skill, department, location (e.g. inference, rust, agent, product)..." />
+      <select id="company-select"><option value="ALL">All Companies</option></select>
+      <label class="toggle"><input type="checkbox" id="remote-only" /> Remote Only</label>
+      <label class="toggle"><input type="checkbox" id="salary-only" /> Salary Disclosed</label>
+    </section>
+
+    <div id="jobs-count" style="margin-top:14px; font-size:0.88rem; color:var(--muted);">Loading live feed...</div>
+    <section class="jobs-list" id="jobs-list"></section>
+
+    <footer>
+      <div>Last refreshed: <span id="updated-at">--</span> &middot; Powered by automated GitHub Actions &amp; <code>rigelhuang/mcp-data-actors</code>.</div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const searchEl = document.getElementById('search-input');
+      const companyEl = document.getElementById('company-select');
+      const remoteEl = document.getElementById('remote-only');
+      const salaryEl = document.getElementById('salary-only');
+      const jobsListEl = document.getElementById('jobs-list');
+      const jobsCountEl = document.getElementById('jobs-count');
+
+      let allJobs = [];
+
+      function esc(str) {
+        return String(str ?? '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function renderJobs() {
+        const q = searchEl.value.trim().toLowerCase();
+        const comp = companyEl.value;
+        const onlyRemote = remoteEl.checked;
+        const onlySalary = salaryEl.checked;
+
+        const filtered = allJobs.filter((j) => {
+          if (comp !== 'ALL' && j.company !== comp) return false;
+          if (onlyRemote && !j.remote) return false;
+          if (onlySalary && !j.compensation) return false;
+          if (q) {
+            const hay = `${j.company} ${j.title} ${j.department} ${j.location} ${j.compensation}`.toLowerCase();
+            if (!hay.includes(q)) return false;
+          }
+          return true;
+        });
+
+        jobsCountEl.textContent = `Showing ${filtered.length} of ${allJobs.length} live openings`;
+
+        if (filtered.length === 0) {
+          jobsListEl.innerHTML = '<div class="empty">No matching openings for these filters. Try clearing Remote/Salary toggles.</div>';
+          return;
+        }
+
+        jobsListEl.innerHTML = filtered.slice(0, 120).map((j) => {
+          const remotePill = j.remote ? '<span class="pill pill-remote">Remote</span>' : '';
+          const salaryPill = j.compensation ? `<span class="pill pill-salary">${esc(j.compensation)}</span>` : '';
+          const dateLabel = j.postedAt ? String(j.postedAt).slice(0, 10) : 'Active';
+          return `
+            <article class="job-card">
+              <div>
+                <div class="job-meta">
+                  <span class="company-pill">${esc(j.company)}</span>
+                  <span>${esc(j.ats.toUpperCase())}</span>
+                </div>
+                <h2 class="job-title" style="margin-top:6px;">${esc(j.title)}</h2>
+              </div>
+              <div class="tags">
+                <span class="pill">${esc(j.department)}</span>
+                <span class="pill">${esc(j.location)}</span>
+                ${remotePill}
+                ${salaryPill}
+              </div>
+              <div class="job-foot">
+                <span>${esc(dateLabel)}</span>
+                <a href="${esc(j.url)}" target="_blank" rel="noopener">Apply Direct &rarr;</a>
+              </div>
+            </article>
+          `;
+        }).join('');
+      }
+
+      async function boot() {
+        try {
+          const [jobsRes, partnerRes] = await Promise.all([
+            fetch('./data/live-ai-jobs.json'),
+            fetch('./data/partner-slots.json').catch(() => null),
+          ]);
+          const data = await jobsRes.json();
+          allJobs = Array.isArray(data.jobs) ? data.jobs : [];
+
+          document.getElementById('stat-total').textContent = String(data.totalJobs ?? allJobs.length);
+          document.getElementById('stat-salary').textContent = String(data.salaryDisclosedCount ?? 0);
+          document.getElementById('stat-remote').textContent = String(data.remoteCount ?? 0);
+          document.getElementById('stat-boards').textContent = `${data.healthySources ?? 0}/${data.sourceCount ?? 0}`;
+          document.getElementById('updated-at').textContent = data.generatedAt || '--';
+
+          const companies = [...new Set(allJobs.map((j) => j.company))].sort();
+          for (const c of companies) {
+            const opt = document.createElement('option');
+            opt.value = c;
+            opt.textContent = c;
+            companyEl.appendChild(opt);
+          }
+
+          if (partnerRes && partnerRes.ok) {
+            const partnerData = await partnerRes.json();
+            const slots = Array.isArray(partnerData.featuredSlots) ? partnerData.featuredSlots : [];
+            document.getElementById('partner-grid').innerHTML = slots.map((s) => `
+              <div class="partner-card">
+                <div>
+                  <span class="badge">${esc(s.badge)}</span>
+                  <h3 style="margin:8px 0 4px; font-size:1.02rem;">${esc(s.title)}</h3>
+                  <p style="margin:0; font-size:0.88rem; color:var(--muted);">${esc(s.description)}</p>
+                </div>
+                <a href="${esc(s.ctaUrl)}" target="_blank" rel="noopener" style="font-weight:600; font-size:0.88rem;">${esc(s.ctaLabel)}</a>
+              </div>
+            `).join('');
+          }
+
+          renderJobs();
+        } catch (err) {
+          jobsCountEl.textContent = 'Failed to load live feed JSON.';
+          jobsListEl.innerHTML = `<div class="empty">Unable to load ./data/live-ai-jobs.json (${esc(err.message)})</div>`;
+        }
+      }
+
+      searchEl.addEventListener('input', renderJobs);
+      companyEl.addEventListener('change', renderJobs);
+      remoteEl.addEventListener('change', renderJobs);
+      salaryEl.addEventListener('change', renderJobs);
+
+      boot();
+    })();
+  </script>
+</body>
+</html>

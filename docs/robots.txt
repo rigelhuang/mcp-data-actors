@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rigelhuang.github.io/mcp-data-actors/sitemap.xml

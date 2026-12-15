@@ -1,0 +1,22 @@
+{
+  "updatedAt": "2026-12-15T11:54:29.528Z",
+  "monetizationNote": "Direct ATS public boards only; zero scraping of paywalled sites. Contact via GitHub Sponsors or issues for featured partner placement.",
+  "featuredSlots": [
+    {
+      "id": "apify-ats-actor",
+      "badge": "LIVE ON APIFY STORE",
+      "title": "Automate 100+ Custom Company Career Boards via API or MCP",
+      "description": "Run structured Greenhouse, Lever, and Ashby extraction at $0.50 per 1,000 jobs for recruiting pipelines, AI agents, and market intelligence.",
+      "ctaLabel": "Open ATS Career Jobs Scraper ->",
+      "ctaUrl": "https://apify.com/outstanding_jardiniere/ats-career-jobs-scraper"
+    },
+    {
+      "id": "github-sponsors",
+      "badge": "OPEN PARTNER SLOT",
+      "title": "Sponsor Your AI DevTool or Recruiting Team Here",
+      "description": "Zero-middleman featured placement on the daily AI & Top Tech Jobs Radar. Transparent GitHub-verified traffic & JSON feed.",
+      "ctaLabel": "Explore MCP Data Actors Portal ->",
+      "ctaUrl": "https://rigelhuang.github.io/mcp-data-actors/"
+    }
+  ]
+}
