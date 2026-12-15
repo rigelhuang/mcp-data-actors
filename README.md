@@ -1,8 +1,10 @@
 # Fast, Low-Cost MCP-Ready Data Scrapers ($0.50/1K)
 
-Production-grade, zero-proxy **Model Context Protocol (MCP)** & **Apify Store** scrapers built for AI Agents (Claude Desktop, Cursor, Windsurf, OpenAI / n8n / Zapier) and data pipelines.
+> **[Interactive Developer Portal & MCP Config Builder →](https://rigelhuang.github.io/mcp-data-actors/)** · **[Creator Storefront on Apify →](https://apify.com/outstanding_jardiniere)**
 
-Every actor runs on pure HTTP/protocol feeds with **100% schema-validated JSON outputs**, automatic self-healing health checks, and transparent **Pay-Per-Event (PPE)** pricing starting at **`$0.50` per 1,000 records** (with generous free-tier trial runs).
+Production-grade, zero-proxy **Model Context Protocol (MCP)** & **Apify Store** scrapers built for AI Agents (Claude Desktop, Cursor, Windsurf, OpenAI, n8n, Zapier) and automated data pipelines.
+
+Every actor runs on pure HTTP/protocol feeds with **100% schema-validated JSON outputs**, daily automated cloud health checks, and transparent **Pay-Per-Event (PPE)** pricing starting at **`$0.50` per 1,000 records** (with generous free-tier trial runs).
 
 ---
 
@@ -22,7 +24,7 @@ Every actor runs on pure HTTP/protocol feeds with **100% schema-validated JSON o
 
 ## Connect via MCP (Claude Desktop / Cursor / Windsurf)
 
-Add the official [Apify MCP Server](https://mcp.apify.com) to your MCP client config and invoke any of the Actors above directly from natural language:
+Add the official [Apify MCP Server](https://mcp.apify.com) to your MCP client config (or customize interactively at [rigelhuang.github.io/mcp-data-actors](https://rigelhuang.github.io/mcp-data-actors/)):
 
 ```json
 {
@@ -44,7 +46,7 @@ Add the official [Apify MCP Server](https://mcp.apify.com) to your MCP client co
 
 ---
 
-## Programmatic Quickstarts (Node.js & Python)
+## Programmatic Quickstarts (Node.js, Python, cURL & n8n)
 
 ### Node.js (`apify-client`)
 
@@ -53,7 +55,7 @@ import { ApifyClient } from 'apify-client';
 
 const client = new ApifyClient({ token: process.env.APIFY_TOKEN });
 
-// Example: Scrape remote engineering roles from Greenhouse, Ashby & Lever
+// Scrape remote engineering roles from Greenhouse, Ashby & Lever
 const run = await client.actor('outstanding_jardiniere/ats-career-jobs-scraper').call({
   companies: ['greenhouse:anthropic', 'ashby:linear', 'lever:palantir'],
   keyword: 'engineer',
@@ -73,7 +75,7 @@ from apify_client import ApifyClient
 
 client = ApifyClient(os.environ["APIFY_TOKEN"])
 
-# Example: Extract 1-2 star negative pain-point reviews from iOS App Store
+# Extract 1-2 star negative pain-point reviews from iOS App Store
 run = client.actor("outstanding_jardiniere/appstore-reviews-scraper").call(run_input={
     "appIds": ["6448311069"],
     "countries": ["us", "gb"],
@@ -84,4 +86,12 @@ run = client.actor("outstanding_jardiniere/appstore-reviews-scraper").call(run_i
 
 items = client.dataset(run["defaultDatasetId"]).list_items().items
 print(items[:5])
+```
+
+### cURL / n8n / Zapier HTTP Request (Run Synchronously & Return Dataset Items)
+
+```bash
+curl -X POST "https://api.apify.com/v2/acts/outstanding_jardiniere~google-news-rss-scraper/run-sync-get-dataset-items?token=${APIFY_TOKEN}" \
+  -H "Content-Type: application/json" \
+  -d '{"queries": ["artificial intelligence"], "timeframe": "24h", "maxItems": 25}'
 ```

@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MCP &amp; Apify Data Infrastructure — Zero-Proxy Scrapers From $0.50/1K</title>
+  <meta name="description" content="Production-grade, zero-proxy MCP-ready Apify Actors for Greenhouse/Lever/Ashby jobs, iOS App Store reviews, Google News RSS, Substack, CISA KEV/EPSS, FDA recalls, and B2B domain audits." />
+  <style>
+    :root {
+      --bg: #070b14;
+      --surface: #0f172a;
+      --surface-2: #162038;
+      --border: #24324d;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-2: #818cf8;
+      --green: #34d399;
+      --amber: #fbbf24;
+      --radius: 14px;
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      background: radial-gradient(circle at 15% 0%, #172554 0%, var(--bg) 45%);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(7, 11, 20, 0.85);
+      backdrop-filter: blur(8px);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 62px;
+      gap: 16px;
+    }
+    .brand { font-weight: 700; font-size: 1.05rem; color: var(--text); display: flex; align-items: center; gap: 10px; }
+    .dot { width: 10px; height: 10px; border-radius: 50%; background: var(--green); box-shadow: 0 0 12px var(--green); }
+    .nav-links { display: flex; gap: 18px; font-size: 0.92rem; align-items: center; }
+    .nav-links a { color: var(--muted); }
+    .nav-links a:hover { color: var(--text); text-decoration: none; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 18px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.12s ease, opacity 0.12s ease;
+    }
+    .btn:hover { transform: translateY(-1px); text-decoration: none; }
+    .btn-primary { background: linear-gradient(135deg, #0284c7, #4f46e5); color: #fff; }
+    .btn-outline { background: var(--surface); border-color: var(--border); color: var(--text); }
+    .hero { padding: 64px 0 42px; text-align: center; }
+    .pill {
+      display: inline-block;
+      padding: 5px 14px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.12);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #7dd3fc;
+      font-size: 0.82rem;
+      font-weight: 600;
+      margin-bottom: 18px;
+    }
+    h1 { font-size: clamp(2rem, 4.4vw, 3.1rem); line-height: 1.15; margin: 0 0 16px; letter-spacing: -0.02em; }
+    .hero p { max-width: 740px; margin: 0 auto 28px; color: var(--muted); font-size: 1.08rem; }
+    .hero-ctas { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: 34px; }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 14px;
+      max-width: 880px;
+      margin: 0 auto;
+    }
+    .metric-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    .metric-val { font-size: 1.4rem; font-weight: 800; color: var(--text); }
+    .metric-lbl { font-size: 0.82rem; color: var(--muted); margin-top: 2px; }
+    section { padding: 42px 0; }
+    .section-title { font-size: 1.65rem; margin: 0 0 8px; }
+    .section-sub { color: var(--muted); margin: 0 0 24px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(310px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .tag {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 6px;
+      white-space: nowrap;
+    }
+    .tag-flagship { background: rgba(52, 211, 153, 0.14); color: var(--green); border: 1px solid rgba(52, 211, 153, 0.35); }
+    .tag-b2b { background: rgba(129, 140, 248, 0.14); color: #a5b4fc; border: 1px solid rgba(129, 140, 248, 0.35); }
+    .card h3 { margin: 0; font-size: 1.12rem; }
+    .card p { margin: 8px 0 0; color: var(--muted); font-size: 0.92rem; }
+    .price-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.86rem;
+      padding: 10px 12px;
+      background: var(--surface-2);
+      border-radius: 8px;
+      border: 1px solid var(--border);
+    }
+    .price-row strong { color: var(--green); }
+    .fields { font-family: var(--mono); font-size: 0.76rem; color: #cbd5e1; background: #090e1a; padding: 8px 10px; border-radius: 8px; border: 1px solid #1e293b; overflow-x: auto; }
+    .builder {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 24px;
+    }
+    @media (max-width: 820px) { .builder { grid-template-columns: 1fr; } }
+    .checks { display: flex; flex-direction: column; gap: 10px; }
+    .check-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      cursor: pointer;
+      font-size: 0.9rem;
+    }
+    .check-item input { accent-color: var(--accent); width: 16px; height: 16px; cursor: pointer; }
+    .code-wrap { position: relative; display: flex; flex-direction: column; gap: 10px; }
+    pre {
+      margin: 0;
+      padding: 16px;
+      background: #050811;
+      border: 1px solid #1e293b;
+      border-radius: 10px;
+      font-family: var(--mono);
+      font-size: 0.82rem;
+      line-height: 1.5;
+      color: #e2e8f0;
+      overflow-x: auto;
+      max-height: 360px;
+    }
+    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .tab-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 8px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.86rem;
+    }
+    .tab-btn.active { background: #1e293b; color: var(--accent); border-color: var(--accent); }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 30px 0;
+      color: var(--muted);
+      font-size: 0.88rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand"><span class="dot"></span><span>Rigel MCP Data Infra</span></div>
+      <div class="nav-links">
+        <a href="#actors">Actors</a>
+        <a href="#mcp-builder">MCP Builder</a>
+        <a href="#samples">Sample JSON</a>
+        <a href="https://github.com/rigelhuang/mcp-data-actors" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn btn-primary" href="https://apify.com/outstanding_jardiniere" target="_blank" rel="noopener">Apify Store →</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="pill">Production-Ready · Zero-Proxy · Daily Automated Health Checks</span>
+      <h1>Fast, Zero-Proxy Data Actors<br/>for AI Agents &amp; Automation</h1>
+      <p>
+        Skip bloated headless browsers and overpriced proxy markups. Connect Claude, Cursor, Windsurf, n8n, or Python directly to clean, 100% schema-validated JSON feeds starting at <strong>$0.50 per 1,000 records</strong>.
+      </p>
+      <div class="hero-ctas">
+        <a class="btn btn-primary" href="https://apify.com/outstanding_jardiniere" target="_blank" rel="noopener">Browse All 7 Actors on Apify</a>
+        <a class="btn btn-outline" href="#mcp-builder">Build Your MCP Config ↓</a>
+      </div>
+      <div class="metrics">
+        <div class="metric-card">
+          <div class="metric-val">$0.50 / 1K</div>
+          <div class="metric-lbl">vs $3–$5/1K legacy browser scrapers</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val">&lt; 2 sec</div>
+          <div class="metric-lbl">Pure HTTP &amp; RSS execution speed</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val">100%</div>
+          <div class="metric-lbl">Schema assertion before delivery</div>
+        </div>
+        <div class="metric-card">
+          <div class="metric-val">Pay-Per-Event</div>
+          <div class="metric-lbl">Free trial runs · Zero subscriptions</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="actors">
+      <h2 class="section-title">Production Actor Catalog</h2>
+      <p class="section-sub">Every Actor includes generous free trial runs and native Model Context Protocol (MCP) compatibility.</p>
+      <div class="grid" id="actor-grid"></div>
+    </section>
+
+    <section id="mcp-builder">
+      <h2 class="section-title">Interactive MCP Config Builder</h2>
+      <p class="section-sub">Select the tools your AI agent needs and copy the ready-to-paste <code>mcp.apify.com</code> JSON config for Claude Desktop, Cursor, or Windsurf.</p>
+      <div class="builder">
+        <div>
+          <div class="checks" id="mcp-checks"></div>
+        </div>
+        <div class="code-wrap">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span style="font-size:0.86rem;color:var(--muted);font-weight:600;">mcp_config.json</span>
+            <button class="btn btn-primary" id="copy-btn" type="button" style="padding:7px 14px;font-size:0.84rem;">Copy MCP Config</button>
+          </div>
+          <pre id="mcp-code"></pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="samples">
+      <h2 class="section-title">Verified Sample JSON Payloads</h2>
+      <p class="section-sub">Actual schema-validated outputs produced by our daily automated smoke-test sentinel.</p>
+      <div class="tabs" id="sample-tabs"></div>
+      <pre id="sample-code"></pre>
+    </section>
+
+    <footer>
+      <div>Built by <a href="https://github.com/rigelhuang" target="_blank" rel="noopener">Rigel Huang</a> · Hosted on <a href="https://apify.com/outstanding_jardiniere" target="_blank" rel="noopener">Apify Store</a></div>
+      <div><a href="https://github.com/rigelhuang/mcp-data-actors" target="_blank" rel="noopener">Docs &amp; SDK Quickstarts</a> · <a href="https://github.com/rigelhuang/semafc-oral-glp1" target="_blank" rel="noopener">Open Research</a></div>
+    </footer>
+  </main>
+
+  <script>
+    const ACTORS = [
+      {
+        slug: "ats-career-jobs-scraper",
+        name: "Greenhouse, Lever & Ashby Jobs Scraper",
+        badge: "FLAGSHIP · JOBS",
+        tagClass: "tag-flagship",
+        desc: "Extract live job postings directly from Anthropic, OpenAI, Stripe, Vercel, Linear, Palantir, or any custom ATS career board without LinkedIn cookies or proxies.",
+        price: "$0.50 / 1K jobs",
+        freeCap: "30 jobs/run free",
+        fields: "company, atsProvider, title, department, location, isRemote, compensation, applyUrl",
+        defaultChecked: true
+      },
+      {
+        slug: "appstore-reviews-scraper",
+        name: "App Store Reviews Scraper (iOS Multi-Country)",
+        badge: "FLAGSHIP · REVIEWS",
+        tagClass: "tag-flagship",
+        desc: "Scrape iOS App Store reviews across multiple countries (us, gb, jp, de), filter 1-2 star pain points, track app versions, and classify sentiment.",
+        price: "$0.50 / 1K reviews",
+        freeCap: "30 reviews/run free",
+        fields: "appName, country, rating, sentimentTag, title, content, appVersion, updatedAt",
+        defaultChecked: true
+      },
+      {
+        slug: "google-news-rss-scraper",
+        name: "Google News Real-Time RSS Scraper",
+        badge: "FLAGSHIP · NEWS",
+        tagClass: "tag-flagship",
+        desc: "Fast real-time news & PR coverage monitor across queries, timeframes (1h/1d/7d/30d), publisher sites, and regional editions.",
+        price: "$0.50 / 1K articles",
+        freeCap: "30 articles/run free",
+        fields: "query, title, sourceName, sourceUrl, publishedAt, url, country, language",
+        defaultChecked: true
+      },
+      {
+        slug: "substack-posts-scraper",
+        name: "Substack Posts & Engagement Scraper",
+        badge: "FLAGSHIP · MEDIA",
+        tagClass: "tag-flagship",
+        desc: "Extract Substack newsletter posts, subtitles, authors, paywall flags, word counts, and reaction/comment/restack metrics across custom domains.",
+        price: "$0.80 / 1K posts",
+        freeCap: "25 posts/run free",
+        fields: "publication, title, authorName, postDate, isPaywalled, reactionCount, commentCount, wordCount",
+        defaultChecked: true
+      },
+      {
+        slug: "kev-epss-vuln-intel",
+        name: "Exploited CVE & EPSS Intel Enricher",
+        badge: "SECOPS · B2B",
+        tagClass: "tag-b2b",
+        desc: "Join CISA Known Exploited Vulnerabilities (KEV), FIRST.org EPSS 30-day exploit probabilities, and OSV.dev open-source fixes into a 0-100 risk feed.",
+        price: "$2.50 / 1K CVEs",
+        freeCap: "25 CVEs/run free",
+        fields: "cveId, priorityScore, riskTier, inCisaKev, knownRansomwareUse, epssScore, osvPackages",
+        defaultChecked: false
+      },
+      {
+        slug: "fda-recall-monitor",
+        name: "FDA Recall & Compliance Monitor",
+        badge: "COMPLIANCE · B2B",
+        tagClass: "tag-b2b",
+        desc: "Normalize U.S. FDA Food, Drug, and Medical Device enforcement recalls with 0-100 severity scoring for supply-chain risk & compliance teams.",
+        price: "$3.00 / 1K recalls",
+        freeCap: "25 recalls/run free",
+        fields: "recallNumber, category, severityScore, classification, status, recallingFirm, reasonForRecall",
+        defaultChecked: false
+      },
+      {
+        slug: "b2b-domain-auditor",
+        name: "B2B Domain SSL & DMARC Auditor",
+        badge: "OUTBOUND · B2B",
+        tagClass: "tag-b2b",
+        desc: "Audit prospect domains via live TLS handshake, DNS-over-HTTPS (MX/SPF/DMARC), and security headers to surface high-intent agency/MSP lead signals.",
+        price: "$2.00 / 1K domains",
+        freeCap: "20 domains/run free",
+        fields: "domain, hygieneRiskScore, riskTier, sslDaysRemaining, emailProvider, dmarcPolicy, leadSignals",
+        defaultChecked: false
+      }
+    ];
+
+    const SAMPLES = {
+      "ATS Career Jobs": {
+        jobId: "gh-vercel-6231864004",
+        company: "vercel",
+        atsProvider: "greenhouse",
+        title: "Account Executive, Commercial",
+        department: "General",
+        location: "Remote - Germany",
+        isRemote: true,
+        compensation: null,
+        publishedAt: "2026-12-02T18:26:25.000Z",
+        applyUrl: "https://job-boards.greenhouse.io/vercel/jobs/6231864004"
+      },
+      "App Store Reviews": {
+        reviewId: "14907990632",
+        appId: "6448311069",
+        appName: "ChatGPT",
+        country: "US",
+        rating: 5,
+        sentimentTag: "POSITIVE",
+        title: "Love it",
+        appVersion: "1.2026.336",
+        updatedAt: "2026-12-13T13:25:41.000Z"
+      },
+      "Google News RSS": {
+        query: "artificial intelligence",
+        title: "Got $1,000? 3 Magnificent Artificial Intelligence (AI) Stocks to Buy and Hold Through 2030.",
+        sourceName: "Nasdaq",
+        sourceUrl: "https://www.nasdaq.com",
+        publishedAt: "2026-12-15T00:01:00.000Z",
+        country: "US",
+        language: "en"
+      },
+      "Substack Posts": {
+        postId: "228749710",
+        publication: "newsletter.pragmaticengineer.com",
+        title: "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+        authorName: "Gergely Orosz",
+        postDate: "2026-12-10T17:36:16.296Z",
+        isPaywalled: true,
+        reactionCount: 45,
+        commentCount: 9,
+        wordCount: 3124
+      }
+    };
+
+    const grid = document.getElementById("actor-grid");
+    grid.innerHTML = ACTORS.map(a => `
+      <article class="card">
+        <div>
+          <div class="card-top">
+            <h3>${a.name}</h3>
+            <span class="tag ${a.tagClass}">${a.badge}</span>
+          </div>
+          <p>${a.desc}</p>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:10px;">
+          <div class="price-row"><span><strong>${a.price}</strong></span><span style="color:var(--muted)">${a.freeCap}</span></div>
+          <div class="fields">${a.fields}</div>
+          <a class="btn btn-outline" href="https://apify.com/outstanding_jardiniere/${a.slug}" target="_blank" rel="noopener">Run Free on Apify Store →</a>
+        </div>
+      </article>
+    `).join("");
+
+    const checksEl = document.getElementById("mcp-checks");
+    const mcpCodeEl = document.getElementById("mcp-code");
+    const copyBtn = document.getElementById("copy-btn");
+
+    function renderMcpSnippet() {
+      const selected = [...checksEl.querySelectorAll("input:checked")].map(el => `outstanding_jardiniere/${el.value}`);
+      const actorsParam = selected.length ? selected.join(",") : "outstanding_jardiniere/ats-career-jobs-scraper";
+      const cfg = {
+        mcpServers: {
+          "apify-data-infra": {
+            command: "npx",
+            args: [
+              "-y",
+              "mcp-remote",
+              `https://mcp.apify.com/?actors=${actorsParam}`
+            ],
+            env: {
+              APIFY_TOKEN: "<YOUR_APIFY_TOKEN>"
+            }
+          }
+        }
+      };
+      mcpCodeEl.textContent = JSON.stringify(cfg, null, 2);
+    }
+
+    checksEl.innerHTML = ACTORS.map(a => `
+      <label class="check-item">
+        <span style="display:flex;align-items:center;gap:10px;">
+          <input type="checkbox" value="${a.slug}" ${a.defaultChecked ? "checked" : ""} />
+          <span>${a.name}</span>
+        </span>
+        <span style="color:var(--green);font-size:0.8rem;font-weight:700;">${a.price}</span>
+      </label>
+    `).join("");
+    checksEl.addEventListener("change", renderMcpSnippet);
+    renderMcpSnippet();
+
+    copyBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText(mcpCodeEl.textContent);
+        copyBtn.textContent = "Copied!";
+        setTimeout(() => { copyBtn.textContent = "Copy MCP Config"; }, 1800);
+      } catch {
+        copyBtn.textContent = "Select & Copy";
+      }
+    });
+
+    const tabsEl = document.getElementById("sample-tabs");
+    const sampleCodeEl = document.getElementById("sample-code");
+    const sampleKeys = Object.keys(SAMPLES);
+    function selectSample(key) {
+      [...tabsEl.children].forEach(b => b.classList.toggle("active", b.dataset.key === key));
+      sampleCodeEl.textContent = JSON.stringify(SAMPLES[key], null, 2);
+    }
+    tabsEl.innerHTML = sampleKeys.map((k, i) => `<button type="button" class="tab-btn ${i === 0 ? "active" : ""}" data-key="${k}">${k}</button>`).join("");
+    tabsEl.addEventListener("click", (e) => {
+      if (e.target.dataset.key) selectSample(e.target.dataset.key);
+    });
+    selectSample(sampleKeys[0]);
+  </script>
+</body>
+</html>
