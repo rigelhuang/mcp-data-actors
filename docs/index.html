@@ -491,7 +491,7 @@
 
     // First-party zero-cookie telemetry (activates automatically once Worker endpoint is configured)
     (function () {
-      const TELEMETRY_URL = window.__RIGEL_TELEMETRY_URL || '';
+      const TELEMETRY_URL = window.__RIGEL_TELEMETRY_URL || 'https://rigel-auto-data-gateway.rigelhuang-data.workers.dev/v1/track';
       function track(event, target) {
         if (!TELEMETRY_URL) return;
         const refHost = document.referrer ? (function () { try { return new URL(document.referrer).hostname; } catch { return 'other'; } })() : 'direct';
