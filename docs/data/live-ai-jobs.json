@@ -3,7 +3,7 @@
   "sourceCount": 16,
   "healthySources": 16,
   "totalJobs": 400,
-  "remoteCount": 284,
+  "remoteCount": 285,
   "salaryDisclosedCount": 109,
   "companies": [
     {
@@ -45,7 +45,7 @@
       "company": "Cloudflare",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 557,
+      "totalAvailable": 553,
       "sampled": 25
     },
     {
@@ -80,7 +80,7 @@
       "company": "ElevenLabs",
       "ats": "ashby",
       "status": "OK",
-      "totalAvailable": 90,
+      "totalAvailable": 92,
       "sampled": 25
     },
     {
@@ -94,7 +94,7 @@
       "company": "Notion",
       "ats": "ashby",
       "status": "OK",
-      "totalAvailable": 171,
+      "totalAvailable": 169,
       "sampled": 25
     },
     {
@@ -1019,6 +1019,18 @@
       "compensation": "$130K – $210K • Offers Equity",
       "postedAt": "2026-10-30T20:36:27.972+00:00",
       "url": "https://jobs.ashbyhq.com/Perplexity/e03bf342-0407-45aa-b084-9aaf6939eea5"
+    },
+    {
+      "id": "ashby-perplexity-27dd2e43-e2b0-48e8-a339-b2842b4c3298",
+      "company": "Perplexity",
+      "ats": "ashby",
+      "title": "Sales Enablement Operations Manager",
+      "department": "Sales",
+      "location": "San Francisco",
+      "remote": true,
+      "compensation": "$165K – $210K • Offers Equity",
+      "postedAt": "2026-10-30T17:03:45.202+00:00",
+      "url": "https://jobs.ashbyhq.com/Perplexity/27dd2e43-e2b0-48e8-a339-b2842b4c3298"
     },
     {
       "id": "ashby-linear-eac7f181-d658-4943-9430-51bae2bcd110",
