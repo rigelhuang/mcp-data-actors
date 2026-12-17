@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-15T11:54:29.528Z",
+  "updatedAt": "2026-12-17T06:03:59.540Z",
   "monetizationNote": "Direct ATS public boards only; zero scraping of paywalled sites. Contact via GitHub Sponsors or issues for featured partner placement.",
   "featuredSlots": [
     {
       "id": "apify-ats-actor",
-      "badge": "LIVE ON APIFY STORE",
+      "badge": "FREE ON APIFY STORE",
       "title": "Automate 100+ Custom Company Career Boards via API or MCP",
-      "description": "Run structured Greenhouse, Lever, and Ashby extraction at $0.50 per 1,000 jobs for recruiting pipelines, AI agents, and market intelligence.",
+      "description": "Run structured Greenhouse, Lever, and Ashby extraction free on Apify Store for recruiting pipelines, AI agents, and market intelligence.",
       "ctaLabel": "Open ATS Career Jobs Scraper ->",
       "ctaUrl": "https://apify.com/outstanding_jardiniere/ats-career-jobs-scraper"
     },

@@ -257,9 +257,9 @@ async function main() {
     featuredSlots: [
       {
         id: 'apify-ats-actor',
-        badge: 'LIVE ON APIFY STORE',
+        badge: 'FREE ON APIFY STORE',
         title: 'Automate 100+ Custom Company Career Boards via API or MCP',
-        description: 'Run structured Greenhouse, Lever, and Ashby extraction at $0.50 per 1,000 jobs for recruiting pipelines, AI agents, and market intelligence.',
+        description: 'Run structured Greenhouse, Lever, and Ashby extraction free on Apify Store for recruiting pipelines, AI agents, and market intelligence.',
         ctaLabel: 'Open ATS Career Jobs Scraper ->',
         ctaUrl: 'https://apify.com/outstanding_jardiniere/ats-career-jobs-scraper',
       },
