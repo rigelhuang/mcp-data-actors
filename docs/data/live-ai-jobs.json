@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:03:59.540Z",
+  "generatedAt": "2026-12-17T19:45:59.077Z",
   "sourceCount": 16,
   "healthySources": 16,
   "totalJobs": 400,
@@ -10,49 +10,49 @@
       "company": "Anthropic",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 719,
+      "totalAvailable": 720,
       "sampled": 25
     },
     {
       "company": "Stripe",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 737,
+      "totalAvailable": 743,
       "sampled": 25
     },
     {
       "company": "Vercel",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 78,
+      "totalAvailable": 80,
       "sampled": 25
     },
     {
       "company": "Figma",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 154,
+      "totalAvailable": 157,
       "sampled": 25
     },
     {
       "company": "Databricks",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 773,
+      "totalAvailable": 776,
       "sampled": 25
     },
     {
       "company": "Cloudflare",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 553,
+      "totalAvailable": 555,
       "sampled": 25
     },
     {
       "company": "Coinbase",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 225,
+      "totalAvailable": 224,
       "sampled": 25
     },
     {
@@ -66,7 +66,7 @@
       "company": "OpenAI",
       "ats": "ashby",
       "status": "OK",
-      "totalAvailable": 898,
+      "totalAvailable": 895,
       "sampled": 25
     },
     {
@@ -80,7 +80,7 @@
       "company": "ElevenLabs",
       "ats": "ashby",
       "status": "OK",
-      "totalAvailable": 92,
+      "totalAvailable": 91,
       "sampled": 25
     },
     {
@@ -94,32 +94,92 @@
       "company": "Notion",
       "ats": "ashby",
       "status": "OK",
-      "totalAvailable": 169,
+      "totalAvailable": 170,
       "sampled": 25
     },
     {
       "company": "Ramp",
       "ats": "ashby",
       "status": "OK",
-      "totalAvailable": 185,
+      "totalAvailable": 183,
       "sampled": 25
     },
     {
       "company": "Palantir",
       "ats": "lever",
       "status": "OK",
-      "totalAvailable": 312,
+      "totalAvailable": 314,
       "sampled": 25
     },
     {
       "company": "Zoox",
       "ats": "lever",
       "status": "OK",
-      "totalAvailable": 270,
+      "totalAvailable": 273,
       "sampled": 25
     }
   ],
   "jobs": [
+    {
+      "id": "ashby-openai-81e7ff6f-d113-4ae1-b0e1-da18f724d904",
+      "company": "OpenAI",
+      "ats": "ashby",
+      "title": "Solutions Engineer, Ads Solutions (Portuguese-Speaking)- NYC",
+      "department": "Go To Market",
+      "location": "New York City",
+      "remote": true,
+      "compensation": "$234K – $260K • Offers Equity",
+      "postedAt": "2026-12-17T19:41:45.729+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/81e7ff6f-d113-4ae1-b0e1-da18f724d904"
+    },
+    {
+      "id": "ashby-openai-e86c5c00-30b7-4f96-a757-bf85629902b9",
+      "company": "OpenAI",
+      "ats": "ashby",
+      "title": "Forward Deployment Strategy & Operations",
+      "department": "Go To Market",
+      "location": "San Francisco",
+      "remote": true,
+      "compensation": "$239K – $265K • Offers Equity",
+      "postedAt": "2026-12-17T19:05:39.009+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/e86c5c00-30b7-4f96-a757-bf85629902b9"
+    },
+    {
+      "id": "ashby-ramp-611472be-800f-4c85-907d-d864d515fbe2",
+      "company": "Ramp",
+      "ats": "ashby",
+      "title": "Bank Controller",
+      "department": "Finance",
+      "location": "New York, NY (HQ)",
+      "remote": true,
+      "compensation": "$240K – $330K • Offers Equity",
+      "postedAt": "2026-12-17T18:48:31.448+00:00",
+      "url": "https://jobs.ashbyhq.com/ramp/611472be-800f-4c85-907d-d864d515fbe2"
+    },
+    {
+      "id": "ashby-openai-e4ae48d1-e212-4ab2-a008-27b907e53271",
+      "company": "OpenAI",
+      "ats": "ashby",
+      "title": "Partner Programs Lead",
+      "department": "Partnerships",
+      "location": "San Francisco",
+      "remote": true,
+      "compensation": "$333K – $370K • Offers Equity",
+      "postedAt": "2026-12-17T17:31:01.960+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/e4ae48d1-e212-4ab2-a008-27b907e53271"
+    },
+    {
+      "id": "ashby-openai-86d99884-5e88-4a65-ae17-8ec10971b8a0",
+      "company": "OpenAI",
+      "ats": "ashby",
+      "title": "Partner Sales and Development Manager",
+      "department": "Go To Market",
+      "location": "US - Remote",
+      "remote": true,
+      "compensation": "$347K – $385K • Offers Equity",
+      "postedAt": "2026-12-17T17:06:49.108+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/86d99884-5e88-4a65-ae17-8ec10971b8a0"
+    },
     {
       "id": "ashby-openai-508164ae-7c60-4aec-bcc8-fca4db95c840",
       "company": "OpenAI",
@@ -176,7 +236,7 @@
       "department": "Sales",
       "location": "New York, NY (HQ)",
       "remote": true,
-      "compensation": "$68K – $104.5K • Offers Equity • Offers Commission • 70/30 split",
+      "compensation": "$85K – $105K • Offers Equity • Offers Commission",
       "postedAt": "2026-12-16T18:10:46.344+00:00",
       "url": "https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88"
     },
@@ -184,7 +244,7 @@
       "id": "ashby-openai-841c2eff-bd6b-482f-bc1a-8a0780b26901",
       "company": "OpenAI",
       "ats": "ashby",
-      "title": "Partnerships Lead, Healthcare",
+      "title": "Business Lead, Payer Partnerships",
       "department": "Partnerships",
       "location": "San Francisco",
       "remote": true,
@@ -481,42 +541,6 @@
       "url": "https://jobs.ashbyhq.com/openai/e0064896-6918-4b6c-8e85-13f13fecbde8"
     },
     {
-      "id": "ashby-openai-d2389bb3-5c37-46cb-b171-855193b7f149",
-      "company": "OpenAI",
-      "ats": "ashby",
-      "title": "Forward Deployed Engineer (FDE), Physical Engineering - NYC",
-      "department": "Forward Deployed Engineering",
-      "location": "New York City",
-      "remote": true,
-      "compensation": "$302K – $335K • Offers Equity",
-      "postedAt": "2026-12-14T16:41:49.336+00:00",
-      "url": "https://jobs.ashbyhq.com/openai/d2389bb3-5c37-46cb-b171-855193b7f149"
-    },
-    {
-      "id": "ashby-openai-6fd4c9f4-2599-4017-aed6-de901c9b1a62",
-      "company": "OpenAI",
-      "ats": "ashby",
-      "title": "Data Engineer, People Innovation Labs",
-      "department": "People",
-      "location": "San Francisco",
-      "remote": true,
-      "compensation": "$266K – $385K",
-      "postedAt": "2026-12-14T16:37:11.386+00:00",
-      "url": "https://jobs.ashbyhq.com/openai/6fd4c9f4-2599-4017-aed6-de901c9b1a62"
-    },
-    {
-      "id": "ashby-openai-0da7a34f-b2c8-40ec-8dbf-2063842d458b",
-      "company": "OpenAI",
-      "ats": "ashby",
-      "title": "Support Systems Architect",
-      "department": "User Operations",
-      "location": "San Francisco",
-      "remote": true,
-      "compensation": "$216K – $240K • Offers Equity",
-      "postedAt": "2026-12-14T16:01:40.221+00:00",
-      "url": "https://jobs.ashbyhq.com/openai/0da7a34f-b2c8-40ec-8dbf-2063842d458b"
-    },
-    {
       "id": "ashby-ramp-7ddb6d79-41e5-42f7-8e07-c4efe69d4be0",
       "company": "Ramp",
       "ats": "ashby",
@@ -527,18 +551,6 @@
       "compensation": "$100K – $135K • Offers Equity",
       "postedAt": "2026-12-14T13:58:41.221+00:00",
       "url": "https://jobs.ashbyhq.com/ramp/7ddb6d79-41e5-42f7-8e07-c4efe69d4be0"
-    },
-    {
-      "id": "ashby-openai-4dbef746-0bbc-44b6-bf99-fca3cafb4bd7",
-      "company": "OpenAI",
-      "ats": "ashby",
-      "title": "Technical Program Manager, Cyber Preparedness",
-      "department": "Research",
-      "location": "San Francisco",
-      "remote": true,
-      "compensation": "$207K – $285K • Offers Equity",
-      "postedAt": "2026-12-11T22:42:27.097+00:00",
-      "url": "https://jobs.ashbyhq.com/openai/4dbef746-0bbc-44b6-bf99-fca3cafb4bd7"
     },
     {
       "id": "ashby-ramp-f9549c76-1a7b-4463-aae2-0733c15c1455",
@@ -805,18 +817,6 @@
       "url": "https://jobs.ashbyhq.com/ramp/443cfbb4-9fd2-4511-aa80-ae8dcc94a5b6"
     },
     {
-      "id": "ashby-ramp-690ad816-df67-4d87-9267-894d85d15285",
-      "company": "Ramp",
-      "ats": "ashby",
-      "title": "Technical Consultant, Workday Financial Planning | Enterprise",
-      "department": "Sales",
-      "location": "Remote (US)",
-      "remote": true,
-      "compensation": "$217K – $220K • Offers Equity",
-      "postedAt": "2026-12-03T22:43:42.845+00:00",
-      "url": "https://jobs.ashbyhq.com/ramp/690ad816-df67-4d87-9267-894d85d15285"
-    },
-    {
       "id": "ashby-perplexity-b36dddf5-83e6-465a-8009-01c32e284c44",
       "company": "Perplexity",
       "ats": "ashby",
@@ -1021,18 +1021,6 @@
       "url": "https://jobs.ashbyhq.com/Perplexity/e03bf342-0407-45aa-b084-9aaf6939eea5"
     },
     {
-      "id": "ashby-perplexity-27dd2e43-e2b0-48e8-a339-b2842b4c3298",
-      "company": "Perplexity",
-      "ats": "ashby",
-      "title": "Sales Enablement Operations Manager",
-      "department": "Sales",
-      "location": "San Francisco",
-      "remote": true,
-      "compensation": "$165K – $210K • Offers Equity",
-      "postedAt": "2026-10-30T17:03:45.202+00:00",
-      "url": "https://jobs.ashbyhq.com/Perplexity/27dd2e43-e2b0-48e8-a339-b2842b4c3298"
-    },
-    {
       "id": "ashby-linear-eac7f181-d658-4943-9430-51bae2bcd110",
       "company": "Linear",
       "ats": "ashby",
@@ -1139,6 +1127,42 @@
       "compensation": "$204K – $252K • Offers Equity",
       "postedAt": "2026-01-21T22:22:21.799+00:00",
       "url": "https://jobs.ashbyhq.com/linear/b7669c4b-eeca-421d-ba9a-d90203f6fcb2"
+    },
+    {
+      "id": "lever-zoox-aa14b0e1-2089-4ce8-b711-c737b8e980f4",
+      "company": "Zoox",
+      "ats": "lever",
+      "title": "Senior/Staff Embedded Software Engineer",
+      "department": "Advanced Hardware Engineering",
+      "location": "Foster City, CA",
+      "remote": false,
+      "compensation": "USD 195,000-301,000/per-year-salary",
+      "postedAt": "2026-12-17T18:21:45.253Z",
+      "url": "https://jobs.lever.co/zoox/aa14b0e1-2089-4ce8-b711-c737b8e980f4"
+    },
+    {
+      "id": "lever-zoox-336cf454-6cd2-4ebe-9bac-993c970dc6eb",
+      "company": "Zoox",
+      "ats": "lever",
+      "title": "Senior Team Lead, Vehicle Technicians (1st Shift)",
+      "department": "Fleet Operations",
+      "location": "San Diego, CA",
+      "remote": false,
+      "compensation": "USD 49-67/per-hour-wage",
+      "postedAt": "2026-12-17T17:10:00.542Z",
+      "url": "https://jobs.lever.co/zoox/336cf454-6cd2-4ebe-9bac-993c970dc6eb"
+    },
+    {
+      "id": "lever-zoox-90a74197-43d9-4098-bc53-2f273d8481f5",
+      "company": "Zoox",
+      "ats": "lever",
+      "title": "Senior Team Lead, Readiness & Response (2nd Shift)",
+      "department": "Fleet Operations",
+      "location": "San Diego, CA",
+      "remote": false,
+      "compensation": "USD 92,000-133,000/per-year-salary",
+      "postedAt": "2026-12-17T17:05:13.610Z",
+      "url": "https://jobs.lever.co/zoox/90a74197-43d9-4098-bc53-2f273d8481f5"
     },
     {
       "id": "lever-zoox-d8ea8136-b256-4705-9ad5-ea6ff020aeaf",
@@ -1405,40 +1429,208 @@
       "url": "https://jobs.lever.co/zoox/bac3e86c-051e-4bbe-a301-d49f8429a76c"
     },
     {
-      "id": "lever-zoox-a1ae2adb-7f66-44fd-b72a-08ae1fa2cbe3",
-      "company": "Zoox",
-      "ats": "lever",
-      "title": "Software Systems Engineer - Software Health and Complexity",
-      "department": "Software",
-      "location": "Foster City, CA",
-      "remote": false,
-      "compensation": "USD 175,004-242,000/per-year-salary",
-      "postedAt": "2026-12-10T20:16:25.464Z",
-      "url": "https://jobs.lever.co/zoox/a1ae2adb-7f66-44fd-b72a-08ae1fa2cbe3"
+      "id": "gh-cloudflare-8172200",
+      "company": "Cloudflare",
+      "ats": "greenhouse",
+      "title": "Senior Customer Engineer, Majors - Southwest",
+      "department": "General",
+      "location": "Distributed",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-17T14:18:44-05:00",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8172200?gh_jid=8172200"
     },
     {
-      "id": "lever-zoox-55637d24-5d0a-4fd5-8c1d-95340e92ac5e",
-      "company": "Zoox",
-      "ats": "lever",
-      "title": "Shift / Team Lead, Vehicle Deployment",
-      "department": "Fleet Operations",
-      "location": "San Francisco, CA",
-      "remote": false,
-      "compensation": "USD 87,000-120,000/per-year-salary",
-      "postedAt": "2026-12-10T04:58:35.468Z",
-      "url": "https://jobs.lever.co/zoox/55637d24-5d0a-4fd5-8c1d-95340e92ac5e"
+      "id": "gh-vercel-5848322004",
+      "company": "Vercel",
+      "ats": "greenhouse",
+      "title": "Majors Account Executive, DACH",
+      "department": "General",
+      "location": "Remote - Germany",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-17T14:07:15-05:00",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/5848322004"
     },
     {
-      "id": "lever-zoox-81acae8d-80ac-42ae-a60b-15a9efadd002",
-      "company": "Zoox",
-      "ats": "lever",
-      "title": "Senior/Staff Wireless Systems Engineer",
-      "department": "Advanced Hardware Engineering",
-      "location": "Foster City, CA",
-      "remote": false,
-      "compensation": "USD 226,000-310,000/per-year-salary",
-      "postedAt": "2026-12-09T23:22:49.786Z",
-      "url": "https://jobs.lever.co/zoox/81acae8d-80ac-42ae-a60b-15a9efadd002"
+      "id": "gh-databricks-8920011002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Enterprise Account Executive",
+      "department": "General",
+      "location": "Remote - Illinois",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-17T13:51:57-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8920011002"
+    },
+    {
+      "id": "gh-databricks-8870940002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Strategic Enterprise Account Executive - Airlines",
+      "department": "General",
+      "location": "Remote - Texas",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-17T13:51:52-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8870940002"
+    },
+    {
+      "id": "gh-coinbase-8498908",
+      "company": "Coinbase",
+      "ats": "greenhouse",
+      "title": "Senior Product Manager, Derivatives",
+      "department": "General",
+      "location": "Remote - USA",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-17T13:02:43-05:00",
+      "url": "https://www.coinbase.com/careers/positions/8498908?gh_jid=8498908"
+    },
+    {
+      "id": "gh-stripe-7292520",
+      "company": "Stripe",
+      "ats": "greenhouse",
+      "title": "Backend Engineer, Developer & End-user Experience Platform",
+      "department": "General",
+      "location": "Toronto Canada, San Francisco, Remote in US, Remote in Canada",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-17T12:55:34-05:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=7292520"
+    },
+    {
+      "id": "gh-cloudflare-8495039",
+      "company": "Cloudflare",
+      "ats": "greenhouse",
+      "title": "Analyst Relations Director",
+      "department": "General",
+      "location": "Distributed",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-17T12:49:48-05:00",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8495039?gh_jid=8495039"
+    },
+    {
+      "id": "gh-coinbase-8154856",
+      "company": "Coinbase",
+      "ats": "greenhouse",
+      "title": "Sr. Systems Analyst, Finance, Enterprise Apps",
+      "department": "General",
+      "location": "Remote - USA",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-17T12:16:59-05:00",
+      "url": "https://www.coinbase.com/careers/positions/8154856?gh_jid=8154856"
+    },
+    {
+      "id": "gh-coinbase-8292793",
+      "company": "Coinbase",
+      "ats": "greenhouse",
+      "title": "Senior Machine Learning Engineer, CX",
+      "department": "General",
+      "location": "Remote - USA",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-17T11:47:04-05:00",
+      "url": "https://www.coinbase.com/careers/positions/8292793?gh_jid=8292793"
+    },
+    {
+      "id": "gh-cloudflare-8335069",
+      "company": "Cloudflare",
+      "ats": "greenhouse",
+      "title": "Senior Customer Engineer, Strategic - Seattle, WA",
+      "department": "General",
+      "location": "Distributed",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-17T11:44:45-05:00",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8335069?gh_jid=8335069"
+    },
+    {
+      "id": "gh-databricks-8920452002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Strategic Enterprise Account Executive - Financial Services",
+      "department": "General",
+      "location": "Northeast - United States; Remote - Massachusetts; Remote - New York",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-17T11:37:14-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8920452002"
+    },
+    {
+      "id": "gh-cloudflare-8335624",
+      "company": "Cloudflare",
+      "ats": "greenhouse",
+      "title": "Senior Customer Engineer - Montreal, QC",
+      "department": "General",
+      "location": "Distributed",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-17T09:31:06-05:00",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8335624?gh_jid=8335624"
+    },
+    {
+      "id": "gh-databricks-8989061002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Enterprise Account Executive, State and Local (PA/NJ)",
+      "department": "General",
+      "location": "New Jersey; Remote - Pennsylvania",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-17T09:10:42-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8989061002"
+    },
+    {
+      "id": "gh-cloudflare-8497989",
+      "company": "Cloudflare",
+      "ats": "greenhouse",
+      "title": "Customer Engineer, Majors",
+      "department": "General",
+      "location": "Distributed",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-17T08:14:24-05:00",
+      "url": "https://boards.greenhouse.io/cloudflare/jobs/8497989?gh_jid=8497989"
+    },
+    {
+      "id": "gh-coinbase-8177619",
+      "company": "Coinbase",
+      "ats": "greenhouse",
+      "title": "Threat Intelligence Platform Engineer",
+      "department": "General",
+      "location": "Remote - USA",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-17T03:02:12-05:00",
+      "url": "https://www.coinbase.com/careers/positions/8177619?gh_jid=8177619"
+    },
+    {
+      "id": "gh-coinbase-8088201",
+      "company": "Coinbase",
+      "ats": "greenhouse",
+      "title": "Senior Mobile Engineer, (iOS/Android)",
+      "department": "General",
+      "location": "Remote - USA",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-17T03:02:08-05:00",
+      "url": "https://www.coinbase.com/careers/positions/8088201?gh_jid=8088201"
+    },
+    {
+      "id": "gh-coinbase-8051513",
+      "company": "Coinbase",
+      "ats": "greenhouse",
+      "title": "Senior Onchain Investigator",
+      "department": "General",
+      "location": "Remote - USA",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-17T03:02:04-05:00",
+      "url": "https://www.coinbase.com/careers/positions/8051513?gh_jid=8051513"
     },
     {
       "id": "ashby-notion-7fd77861-6fe7-45ba-958a-97ebe33f642d",
@@ -1669,18 +1861,6 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183053008"
     },
     {
-      "id": "gh-coinbase-8051513",
-      "company": "Coinbase",
-      "ats": "greenhouse",
-      "title": "Senior Onchain Investigator",
-      "department": "General",
-      "location": "Remote - USA",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-16T00:16:24-05:00",
-      "url": "https://www.coinbase.com/careers/positions/8051513?gh_jid=8051513"
-    },
-    {
       "id": "gh-cloudflare-8461146",
       "company": "Cloudflare",
       "ats": "greenhouse",
@@ -1715,18 +1895,6 @@
       "compensation": "",
       "postedAt": "2026-12-16T00:02:51-05:00",
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8400328?gh_jid=8400328"
-    },
-    {
-      "id": "gh-cloudflare-8335069",
-      "company": "Cloudflare",
-      "ats": "greenhouse",
-      "title": "Senior Customer Engineer, Strategic - Seattle, WA",
-      "department": "General",
-      "location": "Distributed",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-16T00:02:50-05:00",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8335069?gh_jid=8335069"
     },
     {
       "id": "gh-cloudflare-8346327",
@@ -2149,30 +2317,6 @@
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922572002"
     },
     {
-      "id": "gh-databricks-8920011002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Enterprise Account Executive",
-      "department": "General",
-      "location": "Remote - Illinois",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-15T20:10:56-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8920011002"
-    },
-    {
-      "id": "gh-databricks-8920452002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Strategic Enterprise Account Executive - Financial Services",
-      "department": "General",
-      "location": "Northeast - United States; Remote - Massachusetts; Remote - New York",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-15T20:10:47-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8920452002"
-    },
-    {
       "id": "gh-databricks-8918565002",
       "company": "Databricks",
       "ats": "greenhouse",
@@ -2221,18 +2365,6 @@
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8886517002"
     },
     {
-      "id": "gh-databricks-8885039002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Solutions Architect - Banking and Capital Markets (FINS)",
-      "department": "General",
-      "location": "New Jersey; New York City, New York; Remote - New York",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-15T20:00:44-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885039002"
-    },
-    {
       "id": "gh-coinbase-8401028",
       "company": "Coinbase",
       "ats": "greenhouse",
@@ -2243,30 +2375,6 @@
       "compensation": "",
       "postedAt": "2026-12-15T20:00:40-05:00",
       "url": "https://www.coinbase.com/careers/positions/8401028?gh_jid=8401028"
-    },
-    {
-      "id": "gh-databricks-8870726002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Enterprise Hunter Account Executive, FSI/ DIB",
-      "department": "General",
-      "location": "Remote - Washington D.C.",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-15T19:58:30-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8870726002"
-    },
-    {
-      "id": "gh-coinbase-8237493",
-      "company": "Coinbase",
-      "ats": "greenhouse",
-      "title": "Senior Software Engineer, Core Reliability",
-      "department": "General",
-      "location": "Remote - USA",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-15T18:17:17-05:00",
-      "url": "https://www.coinbase.com/careers/positions/8237493?gh_jid=8237493"
     },
     {
       "id": "gh-stripe-8475690",
@@ -2485,18 +2593,6 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8387820"
     },
     {
-      "id": "gh-stripe-8397983",
-      "company": "Stripe",
-      "ats": "greenhouse",
-      "title": "Deal Pricing Lead",
-      "department": "General",
-      "location": "SF, NYC, Seattle, Chicago, Remote",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-15T17:31:51-05:00",
-      "url": "https://stripe.com/jobs/search?gh_jid=8397983"
-    },
-    {
       "id": "ashby-elevenlabs-777342d9-9256-4227-8aaa-8bd8e4b6a08b",
       "company": "ElevenLabs",
       "ats": "ashby",
@@ -2593,18 +2689,6 @@
       "url": "https://www.coinbase.com/careers/positions/8460673?gh_jid=8460673"
     },
     {
-      "id": "gh-coinbase-8475722",
-      "company": "Coinbase",
-      "ats": "greenhouse",
-      "title": "Senior Software Engineer, Consumer - Onboarding",
-      "department": "General",
-      "location": "Remote - Singapore",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-15T10:29:38-05:00",
-      "url": "https://www.coinbase.com/careers/positions/8475722?gh_jid=8475722"
-    },
-    {
       "id": "gh-anthropic-5468947008",
       "company": "Anthropic",
       "ats": "greenhouse",
@@ -2653,18 +2737,6 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8472824?gh_jid=8472824"
     },
     {
-      "id": "gh-coinbase-8349028",
-      "company": "Coinbase",
-      "ats": "greenhouse",
-      "title": "Senior Software Engineer, Native Mobile - International",
-      "department": "General",
-      "location": "Remote - Singapore",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-15T02:36:44-05:00",
-      "url": "https://www.coinbase.com/careers/positions/8349028?gh_jid=8349028"
-    },
-    {
       "id": "ashby-elevenlabs-71b1f886-593a-43a3-86db-1ab8e2a83496",
       "company": "ElevenLabs",
       "ats": "ashby",
@@ -2701,18 +2773,6 @@
       "url": "https://jobs.ashbyhq.com/ElevenLabs/a787e8ee-f1c4-422d-95f8-61ffd4eefb95"
     },
     {
-      "id": "gh-coinbase-7366208",
-      "company": "Coinbase",
-      "ats": "greenhouse",
-      "title": "Senior Staff Software Engineer - Blockchain Platform",
-      "department": "General",
-      "location": "Remote - USA",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-14T21:17:00-05:00",
-      "url": "https://www.coinbase.com/careers/positions/7366208?gh_jid=7366208"
-    },
-    {
       "id": "gh-cloudflare-8402822",
       "company": "Cloudflare",
       "ats": "greenhouse",
@@ -2723,18 +2783,6 @@
       "compensation": "",
       "postedAt": "2026-12-14T18:46:10-05:00",
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8402822?gh_jid=8402822"
-    },
-    {
-      "id": "gh-coinbase-8460723",
-      "company": "Coinbase",
-      "ats": "greenhouse",
-      "title": "Manager, Global Screening Strategy & Optimization",
-      "department": "General",
-      "location": "Remote - USA",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-14T17:09:10-05:00",
-      "url": "https://www.coinbase.com/careers/positions/8460723?gh_jid=8460723"
     },
     {
       "id": "ashby-linear-1bae004d-d353-483d-8615-49b6ee5a6701",
@@ -3373,18 +3421,6 @@
       "url": "https://jobs.ashbyhq.com/ElevenLabs/84447286-6ea6-4c13-a7f2-4857baf11b48"
     },
     {
-      "id": "gh-cloudflare-8439590",
-      "company": "Cloudflare",
-      "ats": "greenhouse",
-      "title": "Senior Customer Engineer, Enterprise - North Central",
-      "department": "General",
-      "location": "Distributed",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-08T12:08:25-05:00",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8439590?gh_jid=8439590"
-    },
-    {
       "id": "ashby-elevenlabs-258de005-ab84-4cc7-9a59-1df0c74a12b8",
       "company": "ElevenLabs",
       "ats": "ashby",
@@ -3397,18 +3433,6 @@
       "url": "https://jobs.ashbyhq.com/ElevenLabs/258de005-ab84-4cc7-9a59-1df0c74a12b8"
     },
     {
-      "id": "gh-cloudflare-8400689",
-      "company": "Cloudflare",
-      "ats": "greenhouse",
-      "title": "Head of Majors, Developer GTM",
-      "department": "General",
-      "location": "Distributed",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-07T18:31:55-05:00",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8400689?gh_jid=8400689"
-    },
-    {
       "id": "ashby-notion-6cc63b00-3a79-4f34-ae85-7b7283ecbf1d",
       "company": "Notion",
       "ats": "ashby",
@@ -3419,18 +3443,6 @@
       "compensation": "",
       "postedAt": "2026-12-07T16:28:09.299+00:00",
       "url": "https://jobs.ashbyhq.com/notion/6cc63b00-3a79-4f34-ae85-7b7283ecbf1d"
-    },
-    {
-      "id": "gh-cloudflare-8444236",
-      "company": "Cloudflare",
-      "ats": "greenhouse",
-      "title": "Senior Digital Marketing Manager",
-      "department": "General",
-      "location": "Distributed; Hybrid",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-07T12:50:49-05:00",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8444236?gh_jid=8444236"
     },
     {
       "id": "gh-vercel-6230763004",
@@ -3491,18 +3503,6 @@
       "compensation": "",
       "postedAt": "2026-12-04T18:04:28.015+00:00",
       "url": "https://jobs.ashbyhq.com/notion/0421eae1-7c22-4cd0-a040-53bb021d89b6"
-    },
-    {
-      "id": "gh-cloudflare-8446858",
-      "company": "Cloudflare",
-      "ats": "greenhouse",
-      "title": "Senior Customer Engineer, Denver/Las Vegas/Utah",
-      "department": "General",
-      "location": "Distributed",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-04T14:39:56-05:00",
-      "url": "https://boards.greenhouse.io/cloudflare/jobs/8446858?gh_jid=8446858"
     },
     {
       "id": "ashby-notion-17338911-9313-4146-90f5-abd9fa5a17b0",
@@ -3649,18 +3649,6 @@
       "url": "https://jobs.ashbyhq.com/notion/c2492e50-496c-41b1-8b41-77100f826c26"
     },
     {
-      "id": "ashby-notion-a0d54166-33c2-48aa-ba2e-06a18bb212ad",
-      "company": "Notion",
-      "ats": "ashby",
-      "title": "Americas Workplace Lead",
-      "department": "People",
-      "location": "San Francisco, California",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-11-30T15:14:23.106+00:00",
-      "url": "https://jobs.ashbyhq.com/notion/a0d54166-33c2-48aa-ba2e-06a18bb212ad"
-    },
-    {
       "id": "ashby-notion-81706c75-51b2-462b-ac20-910e9c322d44",
       "company": "Notion",
       "ats": "ashby",
@@ -3707,6 +3695,18 @@
       "compensation": "",
       "postedAt": "2026-11-25T05:44:54.294+00:00",
       "url": "https://jobs.ashbyhq.com/notion/63f3e6dc-d03b-4c7d-a016-e7909e3466a0"
+    },
+    {
+      "id": "ashby-notion-e95ff317-92fe-4e34-88da-a83fe093f017",
+      "company": "Notion",
+      "ats": "ashby",
+      "title": "Solutions Consultant Manager, Commercial (Sales Leadership)",
+      "department": "Sales",
+      "location": "Tokyo, Japan ",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-11-25T00:14:47.290+00:00",
+      "url": "https://jobs.ashbyhq.com/notion/e95ff317-92fe-4e34-88da-a83fe093f017"
     },
     {
       "id": "ashby-linear-af8d37e8-624a-4f2c-af53-c599b97192a3",
@@ -3839,6 +3839,114 @@
       "compensation": "",
       "postedAt": "2026-08-06T19:59:06.175+00:00",
       "url": "https://jobs.ashbyhq.com/linear/5b9997fd-7507-4437-8fd7-14178c99ab5d"
+    },
+    {
+      "id": "lever-palantir-3fad64c5-8560-483b-a73e-c34dec2fda7b",
+      "company": "Palantir",
+      "ats": "lever",
+      "title": "Software Engineer - Connectivity Platform and Product",
+      "department": "Dev",
+      "location": "New York, NY",
+      "remote": false,
+      "compensation": "",
+      "postedAt": "2026-12-17T14:31:53.277Z",
+      "url": "https://jobs.lever.co/palantir/3fad64c5-8560-483b-a73e-c34dec2fda7b"
+    },
+    {
+      "id": "gh-vercel-5752958004",
+      "company": "Vercel",
+      "ats": "greenhouse",
+      "title": "Account Executive, Startups, Activations",
+      "department": "General",
+      "location": "Hybrid - London",
+      "remote": false,
+      "compensation": "",
+      "postedAt": "2026-12-17T14:21:34-05:00",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/5752958004"
+    },
+    {
+      "id": "gh-figma-5822886004",
+      "company": "Figma",
+      "ats": "greenhouse",
+      "title": "Account Executive, Strategic (London, United Kingdom)",
+      "department": "General",
+      "location": "London, England",
+      "remote": false,
+      "compensation": "",
+      "postedAt": "2026-12-17T13:49:09-05:00",
+      "url": "https://boards.greenhouse.io/figma/jobs/5822886004?gh_jid=5822886004"
+    },
+    {
+      "id": "gh-discord-8771034002",
+      "company": "Discord",
+      "ats": "greenhouse",
+      "title": "Staff Technical Program Manager, Security + IT",
+      "department": "General",
+      "location": "San Francisco Bay Area",
+      "remote": false,
+      "compensation": "",
+      "postedAt": "2026-12-17T12:58:43-05:00",
+      "url": "https://job-boards.greenhouse.io/discord/jobs/8771034002"
+    },
+    {
+      "id": "gh-vercel-6115908004",
+      "company": "Vercel",
+      "ats": "greenhouse",
+      "title": "Engineering Manager",
+      "department": "General",
+      "location": "Hybrid - San Francisco, New York City",
+      "remote": false,
+      "compensation": "",
+      "postedAt": "2026-12-17T12:39:56-05:00",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6115908004"
+    },
+    {
+      "id": "gh-vercel-6248589004",
+      "company": "Vercel",
+      "ats": "greenhouse",
+      "title": "Manager, Startup Sales - Activations",
+      "department": "General",
+      "location": "Hybrid - San Francisco",
+      "remote": false,
+      "compensation": "",
+      "postedAt": "2026-12-17T10:52:38-05:00",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6248589004"
+    },
+    {
+      "id": "gh-figma-6293029004",
+      "company": "Figma",
+      "ats": "greenhouse",
+      "title": "International Communications Manager (London, United Kingdom)",
+      "department": "General",
+      "location": "London, England",
+      "remote": false,
+      "compensation": "",
+      "postedAt": "2026-12-17T10:31:03-05:00",
+      "url": "https://boards.greenhouse.io/figma/jobs/6293029004?gh_jid=6293029004"
+    },
+    {
+      "id": "gh-figma-6281440004",
+      "company": "Figma",
+      "ats": "greenhouse",
+      "title": "Growth Marketing Manager",
+      "department": "General",
+      "location": "San Francisco, CA • New York, NY • United States",
+      "remote": false,
+      "compensation": "",
+      "postedAt": "2026-12-17T10:30:35-05:00",
+      "url": "https://boards.greenhouse.io/figma/jobs/6281440004?gh_jid=6281440004"
+    },
+    {
+      "id": "gh-figma-6223879004",
+      "company": "Figma",
+      "ats": "greenhouse",
+      "title": "Product Support Specialist (Bengaluru, India)",
+      "department": "General",
+      "location": "Bengaluru, India",
+      "remote": false,
+      "compensation": "",
+      "postedAt": "2026-12-17T02:22:12-05:00",
+      "url": "https://boards.greenhouse.io/figma/jobs/6223879004?gh_jid=6223879004"
     },
     {
       "id": "lever-palantir-a20e5085-3a36-497e-bf09-11de7f3cb87e",
@@ -4249,18 +4357,6 @@
       "url": "https://job-boards.greenhouse.io/vercel/jobs/5179639004"
     },
     {
-      "id": "gh-vercel-6248589004",
-      "company": "Vercel",
-      "ats": "greenhouse",
-      "title": "Manager, Startup Sales - Activations",
-      "department": "General",
-      "location": "Hybrid - New York City",
-      "remote": false,
-      "compensation": "",
-      "postedAt": "2026-12-14T12:23:13-05:00",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6248589004"
-    },
-    {
       "id": "gh-vercel-6248603004",
       "company": "Vercel",
       "ats": "greenhouse",
@@ -4333,42 +4429,6 @@
       "url": "https://job-boards.greenhouse.io/vercel/jobs/6284012004"
     },
     {
-      "id": "gh-figma-6288373004",
-      "company": "Figma",
-      "ats": "greenhouse",
-      "title": "Senior Manager, Technical Revenue Accounting (Dublin, Ireland)",
-      "department": "General",
-      "location": "Dublin, Ireland",
-      "remote": false,
-      "compensation": "",
-      "postedAt": "2026-12-14T11:34:54-05:00",
-      "url": "https://boards.greenhouse.io/figma/jobs/6288373004?gh_jid=6288373004"
-    },
-    {
-      "id": "gh-figma-6288746004",
-      "company": "Figma",
-      "ats": "greenhouse",
-      "title": "Senior Account Executive, Expansion - Figma Weave (New York, United States)",
-      "department": "General",
-      "location": "New York, NY • United States",
-      "remote": false,
-      "compensation": "",
-      "postedAt": "2026-12-14T11:04:02-05:00",
-      "url": "https://boards.greenhouse.io/figma/jobs/6288746004?gh_jid=6288746004"
-    },
-    {
-      "id": "gh-figma-6283943004",
-      "company": "Figma",
-      "ats": "greenhouse",
-      "title": "AI Engineer",
-      "department": "General",
-      "location": "San Francisco, CA • New York, NY • United States",
-      "remote": false,
-      "compensation": "",
-      "postedAt": "2026-12-14T11:00:08-05:00",
-      "url": "https://boards.greenhouse.io/figma/jobs/6283943004?gh_jid=6283943004"
-    },
-    {
       "id": "gh-discord-8950137002",
       "company": "Discord",
       "ats": "greenhouse",
@@ -4403,18 +4463,6 @@
       "compensation": "",
       "postedAt": "2026-12-10T21:23:26-05:00",
       "url": "https://job-boards.greenhouse.io/discord/jobs/8974495002"
-    },
-    {
-      "id": "gh-figma-6266096004",
-      "company": "Figma",
-      "ats": "greenhouse",
-      "title": "Manager, Designer Advocates - Figma Weave (New York, United States)",
-      "department": "General",
-      "location": "New York, NY",
-      "remote": false,
-      "compensation": "",
-      "postedAt": "2026-12-10T19:20:10-05:00",
-      "url": "https://boards.greenhouse.io/figma/jobs/6266096004?gh_jid=6266096004"
     },
     {
       "id": "gh-discord-8771059002",
@@ -4463,42 +4511,6 @@
       "compensation": "",
       "postedAt": "2026-12-09T12:25:05-05:00",
       "url": "https://job-boards.greenhouse.io/vercel/jobs/6280828004"
-    },
-    {
-      "id": "gh-vercel-6268187004",
-      "company": "Vercel",
-      "ats": "greenhouse",
-      "title": "Director, Partner Marketing",
-      "department": "General",
-      "location": "Hybrid - San Francisco",
-      "remote": false,
-      "compensation": "",
-      "postedAt": "2026-12-09T12:25:04-05:00",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6268187004"
-    },
-    {
-      "id": "gh-vercel-6231045004",
-      "company": "Vercel",
-      "ats": "greenhouse",
-      "title": "Engineering Director, Vercel for Platforms",
-      "department": "General",
-      "location": "Hybrid - San Francisco",
-      "remote": false,
-      "compensation": "",
-      "postedAt": "2026-12-09T12:25:04-05:00",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6231045004"
-    },
-    {
-      "id": "gh-vercel-6262094004",
-      "company": "Vercel",
-      "ats": "greenhouse",
-      "title": "Field Marketing Manager, Enterprise",
-      "department": "General",
-      "location": "Hybrid - San Francisco",
-      "remote": false,
-      "compensation": "",
-      "postedAt": "2026-12-09T12:25:04-05:00",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6262094004"
     },
     {
       "id": "lever-palantir-b02b34a8-5453-441e-8236-d47c2799a634",
@@ -4705,18 +4717,6 @@
       "url": "https://job-boards.greenhouse.io/discord/jobs/8802354002"
     },
     {
-      "id": "gh-discord-8771034002",
-      "company": "Discord",
-      "ats": "greenhouse",
-      "title": "Staff Technical Program Manager, Security + IT",
-      "department": "General",
-      "location": "San Francisco Bay Area",
-      "remote": false,
-      "compensation": "",
-      "postedAt": "2026-12-08T14:53:31-05:00",
-      "url": "https://job-boards.greenhouse.io/discord/jobs/8771034002"
-    },
-    {
       "id": "gh-discord-8865033002",
       "company": "Discord",
       "ats": "greenhouse",
@@ -4919,18 +4919,6 @@
       "compensation": "",
       "postedAt": "2026-11-03T21:42:43.774Z",
       "url": "https://jobs.lever.co/palantir/133e2f49-685b-4234-b118-8d8e6851fb2e"
-    },
-    {
-      "id": "lever-palantir-ca222ecd-b659-4e3e-aee5-d85655c7bbc8",
-      "company": "Palantir",
-      "ats": "lever",
-      "title": "Software Engineer - Applied AI, Defense Applications",
-      "department": "Dev",
-      "location": "Washington, D.C.",
-      "remote": false,
-      "compensation": "",
-      "postedAt": "2026-11-02T22:21:06.185Z",
-      "url": "https://jobs.lever.co/palantir/ca222ecd-b659-4e3e-aee5-d85655c7bbc8"
     }
   ]
 }
