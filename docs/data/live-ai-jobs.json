@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:15:53.477Z",
+  "generatedAt": "2026-12-19T19:07:52.580Z",
   "sourceCount": 16,
   "healthySources": 16,
   "totalJobs": 398,
@@ -66,7 +66,7 @@
       "company": "OpenAI",
       "ats": "ashby",
       "status": "OK",
-      "totalAvailable": 908,
+      "totalAvailable": 906,
       "sampled": 25
     },
     {
