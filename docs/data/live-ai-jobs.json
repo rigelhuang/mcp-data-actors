@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T19:21:18.871Z",
+  "generatedAt": "2026-12-21T10:39:09.913Z",
   "sourceCount": 16,
   "healthySources": 16,
   "totalJobs": 398,
@@ -10,14 +10,14 @@
       "company": "Anthropic",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 725,
+      "totalAvailable": 722,
       "sampled": 25
     },
     {
       "company": "Stripe",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 740,
+      "totalAvailable": 735,
       "sampled": 25
     },
     {
@@ -38,14 +38,14 @@
       "company": "Databricks",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 744,
+      "totalAvailable": 742,
       "sampled": 25
     },
     {
       "company": "Cloudflare",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 560,
+      "totalAvailable": 562,
       "sampled": 25
     },
     {
@@ -66,21 +66,21 @@
       "company": "OpenAI",
       "ats": "ashby",
       "status": "OK",
-      "totalAvailable": 904,
+      "totalAvailable": 907,
       "sampled": 25
     },
     {
       "company": "Perplexity",
       "ats": "ashby",
       "status": "OK",
-      "totalAvailable": 152,
+      "totalAvailable": 151,
       "sampled": 25
     },
     {
       "company": "ElevenLabs",
       "ats": "ashby",
       "status": "OK",
-      "totalAvailable": 87,
+      "totalAvailable": 84,
       "sampled": 25
     },
     {
@@ -120,6 +120,18 @@
     }
   ],
   "jobs": [
+    {
+      "id": "ashby-openai-f50a8575-731e-4ce2-94c8-e28fb82adfb0",
+      "company": "OpenAI",
+      "ats": "ashby",
+      "title": "Technical Threat Investigator (Violent Activities)",
+      "department": "Intelligence & Investigations",
+      "location": "New York City",
+      "remote": true,
+      "compensation": "$198K – $320K • Offers Equity",
+      "postedAt": "2026-12-21T02:42:02.153+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/f50a8575-731e-4ce2-94c8-e28fb82adfb0"
+    },
     {
       "id": "ashby-ramp-3ff6def4-63a5-4b36-b762-6e13c6f7f0c7",
       "company": "Ramp",
@@ -491,18 +503,6 @@
       "compensation": "SGD 221K – SGD 245K • Offers Equity",
       "postedAt": "2026-12-17T19:47:50.989+00:00",
       "url": "https://jobs.ashbyhq.com/openai/923b8689-b5e6-4fb7-a08a-9c6f375c499d"
-    },
-    {
-      "id": "ashby-openai-81e7ff6f-d113-4ae1-b0e1-da18f724d904",
-      "company": "OpenAI",
-      "ats": "ashby",
-      "title": "Solutions Engineer, Ads Solutions (Portuguese-Speaking)- NYC",
-      "department": "Go To Market",
-      "location": "New York City",
-      "remote": true,
-      "compensation": "$234K – $260K • Offers Equity",
-      "postedAt": "2026-12-17T19:41:45.729+00:00",
-      "url": "https://jobs.ashbyhq.com/openai/81e7ff6f-d113-4ae1-b0e1-da18f724d904"
     },
     {
       "id": "ashby-ramp-611472be-800f-4c85-907d-d864d515fbe2",
@@ -1429,16 +1429,304 @@
       "url": "https://jobs.lever.co/zoox/631d12c7-b8fb-403d-9f5b-c2690a1c6a01"
     },
     {
-      "id": "gh-databricks-8741936002",
+      "id": "gh-databricks-8979905002",
       "company": "Databricks",
       "ats": "greenhouse",
-      "title": "Manager/Sr Manager, FDE",
+      "title": "Lakebase Associate Director, Public Sector",
       "department": "General",
-      "location": "Remote - India",
+      "location": "Remote - Washington D.C.",
       "remote": true,
       "compensation": "",
-      "postedAt": "2026-12-18T21:16:31-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002"
+      "postedAt": "2026-12-21T04:48:05-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979905002"
+    },
+    {
+      "id": "gh-databricks-8958602002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Strategic Enterprise Account Executive, TSA",
+      "department": "General",
+      "location": "Remote - Washington D.C.",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-21T04:40:56-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8958602002"
+    },
+    {
+      "id": "gh-databricks-8956726002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Strategic Enterprise Account Executive",
+      "department": "General",
+      "location": "Remote - Ohio",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-21T04:40:34-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8956726002"
+    },
+    {
+      "id": "gh-databricks-8951023002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Sr. Staff Forward Deployed Engineer",
+      "department": "General",
+      "location": "Remote - Washington D.C.; Washington, D.C.",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-21T04:39:47-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8951023002"
+    },
+    {
+      "id": "gh-databricks-8937362002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Solutions Architect",
+      "department": "General",
+      "location": "Remote - Denmark",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-21T04:38:44-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937362002"
+    },
+    {
+      "id": "gh-databricks-8938652002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Solutions Architect - Digital Native Business (DNB)",
+      "department": "General",
+      "location": "Remote - California; San Francisco, California",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-21T04:38:01-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8938652002"
+    },
+    {
+      "id": "gh-databricks-8937336002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Solutions Architect (Pre-sales) - Kansai Region",
+      "department": "General",
+      "location": "Remote - Japan",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-21T04:37:57-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937336002"
+    },
+    {
+      "id": "gh-databricks-8934111002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Forward Deployed Engineer",
+      "department": "General",
+      "location": "Remote - Brazil; Sao Paulo, Brazil",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-21T04:37:39-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8934111002"
+    },
+    {
+      "id": "gh-databricks-8933257002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Named Core Account Executive, Gaming",
+      "department": "General",
+      "location": "Los Angeles, California; Remote - California; San Francisco, California",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-21T04:37:11-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8933257002"
+    },
+    {
+      "id": "gh-databricks-8932854002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Enterprise Account Executive - Financial Services",
+      "department": "General",
+      "location": "Remote - New York",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-21T04:37:08-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8932854002"
+    },
+    {
+      "id": "gh-databricks-8931264002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Strategic Core Account Executive - Telco",
+      "department": "General",
+      "location": "Remote - Washington",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-21T04:35:32-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931264002"
+    },
+    {
+      "id": "gh-databricks-8922732002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Sr. Payroll Analyst",
+      "department": "General",
+      "location": "Remote - California; Remote - New York; San Francisco, California",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-21T04:32:14-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922732002"
+    },
+    {
+      "id": "gh-databricks-8922572002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Sr. Technology Partner Director, Product Partnerships",
+      "department": "General",
+      "location": "Remote - California; Remote - New York",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-21T04:32:12-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922572002"
+    },
+    {
+      "id": "gh-databricks-8918565002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Sr. Solutions Engineer",
+      "department": "General",
+      "location": "Chicago, Illinois; Remote - California; Remote - New York; United States",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-21T04:30:38-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8918565002"
+    },
+    {
+      "id": "gh-databricks-8904745002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Solutions Architect - Digital Native Business (Geo)",
+      "department": "General",
+      "location": "Connecticut; Remote - Massachusetts; Remote - New York; Remote - Pennsylvania",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-21T04:27:35-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8904745002"
+    },
+    {
+      "id": "gh-databricks-8902939002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Strategic Enterprise Account Executive - Financial Services",
+      "department": "General",
+      "location": "Remote - Virginia; Remote - Washington D.C.",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-21T04:25:45-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8902939002"
+    },
+    {
+      "id": "gh-databricks-8886517002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Sr. Solutions Architect - Travel and Hospitality",
+      "department": "General",
+      "location": "Austin, Texas; Chicago, Illinois; Dallas, Texas; Remote - Texas",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-21T04:23:59-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8886517002"
+    },
+    {
+      "id": "gh-databricks-8893596002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Enterprise Account Executive - Financial Services",
+      "department": "General",
+      "location": "Remote - Illinois; Remote - New York; Remote - Texas",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-21T04:23:50-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8893596002"
+    },
+    {
+      "id": "gh-databricks-8885039002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Solutions Architect - Banking and Capital Markets (FINS)",
+      "department": "General",
+      "location": "New Jersey; New York City, New York; Remote - New York",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-21T04:23:23-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8885039002"
+    },
+    {
+      "id": "gh-databricks-8870726002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Enterprise Hunter Account Executive, FSI/ DIB",
+      "department": "General",
+      "location": "Remote - Washington D.C.",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-21T04:22:00-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8870726002"
+    },
+    {
+      "id": "gh-databricks-8870724002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Enterprise Account Executive, Federal Financials",
+      "department": "General",
+      "location": "Remote - Washington D.C.",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-21T04:21:39-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8870724002"
+    },
+    {
+      "id": "gh-databricks-8870940002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Strategic Enterprise Account Executive - Airlines",
+      "department": "General",
+      "location": "Remote - Texas",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-21T04:21:30-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8870940002"
+    },
+    {
+      "id": "gh-databricks-8841962002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Staff Security Engineer, Enterprise Security",
+      "department": "General",
+      "location": "Remote - California; United States",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-21T04:18:19-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8841962002"
+    },
+    {
+      "id": "gh-databricks-8831555002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Staff Product Manager, US Public Sector",
+      "department": "General",
+      "location": "Remote - Virginia; Remote - Washington D.C.",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-21T04:18:11-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8831555002"
+    },
+    {
+      "id": "gh-databricks-8823788002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Sr. Forward Deployed Engineer - Public Sector",
+      "department": "General",
+      "location": "Alabama; Berkeley, California; Connecticut; Kansas City, Missouri; Maryland; New Hampshire; New Jersey; North Carolina; Remote - California; Remote - Colorado; Remote - Illinois; Remote - Massachusetts; Remote - Missouri; Remote - New York; Remote - Pennsylvania; Remote - Virginia; Remote - Washington; Remote - Washington D.C.; Rhode Island; San Diego, California; South Carolina",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-21T04:17:05-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823788002"
     },
     {
       "id": "ashby-notion-18af969b-f135-4609-a932-1383cdc75774",
@@ -1549,18 +1837,6 @@
       "url": "https://www.coinbase.com/careers/positions/8198065?gh_jid=8198065"
     },
     {
-      "id": "gh-databricks-8893596002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Enterprise Account Executive - Financial Services",
-      "department": "General",
-      "location": "Remote - Illinois; Remote - New York; Remote - Texas",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-18T13:06:57-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8893596002"
-    },
-    {
       "id": "gh-anthropic-5486907008",
       "company": "Anthropic",
       "ats": "greenhouse",
@@ -1621,30 +1897,6 @@
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5393452008"
     },
     {
-      "id": "gh-databricks-8582321002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Enterprise Account Executive - Retail",
-      "department": "General",
-      "location": "Remote - Texas",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-18T10:54:14-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8582321002"
-    },
-    {
-      "id": "gh-databricks-7698278002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Enterprise Account Executive",
-      "department": "General",
-      "location": "Remote - Arizona",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-18T10:07:07-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=7698278002"
-    },
-    {
       "id": "gh-coinbase-8393768",
       "company": "Coinbase",
       "ats": "greenhouse",
@@ -1667,18 +1919,6 @@
       "compensation": "",
       "postedAt": "2026-12-18T08:31:40.189+00:00",
       "url": "https://jobs.ashbyhq.com/ElevenLabs/945abd50-09e6-4adb-b59b-0f0d17b9d507"
-    },
-    {
-      "id": "gh-databricks-8503068002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Manager, FDE (Forward Deployed Engineering)",
-      "department": "General",
-      "location": "Remote - India",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-18T02:04:34-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8503068002"
     },
     {
       "id": "ashby-notion-c2dbf320-838c-4740-8744-54393fc6f823",
@@ -1777,18 +2017,6 @@
       "url": "https://job-boards.greenhouse.io/vercel/jobs/5788954004"
     },
     {
-      "id": "gh-databricks-8732052002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Sr. Manager, Field Engineering",
-      "department": "General",
-      "location": "Chicago, Illinois; Connecticut; New Jersey; Remote - New York; Remote - Washington D.C.; San Francisco, California",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-17T16:51:17-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8732052002"
-    },
-    {
       "id": "gh-coinbase-8432016",
       "company": "Coinbase",
       "ats": "greenhouse",
@@ -1823,18 +2051,6 @@
       "compensation": "",
       "postedAt": "2026-12-17T16:46:13-05:00",
       "url": "https://www.coinbase.com/careers/positions/8432022?gh_jid=8432022"
-    },
-    {
-      "id": "gh-databricks-8933257002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Named Core Account Executive, Gaming",
-      "department": "General",
-      "location": "Los Angeles, California; Remote - California; San Francisco, California",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-17T16:06:28-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8933257002"
     },
     {
       "id": "gh-anthropic-5455618008",
@@ -1895,18 +2111,6 @@
       "compensation": "",
       "postedAt": "2026-12-17T14:07:15-05:00",
       "url": "https://job-boards.greenhouse.io/vercel/jobs/5848322004"
-    },
-    {
-      "id": "gh-databricks-8870940002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Strategic Enterprise Account Executive - Airlines",
-      "department": "General",
-      "location": "Remote - Texas",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-17T13:51:52-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8870940002"
     },
     {
       "id": "gh-coinbase-8498908",
@@ -1979,18 +2183,6 @@
       "compensation": "",
       "postedAt": "2026-12-17T09:31:06-05:00",
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8335624?gh_jid=8335624"
-    },
-    {
-      "id": "gh-databricks-8989061002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Enterprise Account Executive, State and Local (PA/NJ)",
-      "department": "General",
-      "location": "New Jersey; Remote - Pennsylvania",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-17T09:10:42-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8989061002"
     },
     {
       "id": "gh-cloudflare-8497989",
@@ -2089,18 +2281,6 @@
       "url": "https://www.coinbase.com/careers/positions/8314303?gh_jid=8314303"
     },
     {
-      "id": "gh-databricks-8490644002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Sr. Engagement Manager, Forward Deployed Engineering - Public Sector",
-      "department": "General",
-      "location": "Remote - Virginia; Remote - Washington D.C.",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-16T16:02:27-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8490644002"
-    },
-    {
       "id": "gh-anthropic-5511457008",
       "company": "Anthropic",
       "ats": "greenhouse",
@@ -2135,18 +2315,6 @@
       "compensation": "",
       "postedAt": "2026-12-16T14:16:25-05:00",
       "url": "https://stripe.com/jobs/search?gh_jid=8332884"
-    },
-    {
-      "id": "gh-databricks-8569633002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Solutions Architect - Communications, Media, Entertainment and Games",
-      "department": "General",
-      "location": "Remote - Colorado",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-16T12:22:04-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8569633002"
     },
     {
       "id": "gh-stripe-8486956",
@@ -2425,174 +2593,6 @@
       "url": "https://jobs.ashbyhq.com/notion/1ae1eab7-731f-4cf9-9a7c-adb22dc737c5"
     },
     {
-      "id": "gh-databricks-8984921002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Forward Deployed Engineer",
-      "department": "General",
-      "location": "Atlanta, Georgia; Austin, Texas; Bellevue, Washington; Boston, Massachusetts; Chicago, Illinois; Dallas, Texas; Denver, Colorado; Los Angeles, California; Mountain View, California; New York City, New York; Remote - California; San Francisco, California; Seattle, Washington",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-15T20:37:45-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002"
-    },
-    {
-      "id": "gh-databricks-8979905002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Lakebase Associate Director, Public Sector",
-      "department": "General",
-      "location": "Remote - Washington D.C.",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-15T20:30:36-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979905002"
-    },
-    {
-      "id": "gh-databricks-8958602002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Strategic Enterprise Account Executive, TSA",
-      "department": "General",
-      "location": "Remote - Washington D.C.",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-15T20:22:38-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8958602002"
-    },
-    {
-      "id": "gh-databricks-8956726002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Strategic Enterprise Account Executive",
-      "department": "General",
-      "location": "Remote - Ohio",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-15T20:22:15-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8956726002"
-    },
-    {
-      "id": "gh-databricks-8951023002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Sr. Staff Forward Deployed Engineer",
-      "department": "General",
-      "location": "Remote - Washington D.C.; Washington, D.C.",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-15T20:21:24-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8951023002"
-    },
-    {
-      "id": "gh-databricks-8937362002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Solutions Architect",
-      "department": "General",
-      "location": "Remote - Denmark",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-15T20:20:09-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937362002"
-    },
-    {
-      "id": "gh-databricks-8938652002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Solutions Architect - Digital Native Business (DNB)",
-      "department": "General",
-      "location": "Remote - California; San Francisco, California",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-15T20:19:01-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8938652002"
-    },
-    {
-      "id": "gh-databricks-8937336002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Solutions Architect (Pre-sales) - Kansai Region",
-      "department": "General",
-      "location": "Remote - Japan",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-15T20:18:58-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8937336002"
-    },
-    {
-      "id": "gh-databricks-8934111002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Forward Deployed Engineer",
-      "department": "General",
-      "location": "Remote - Brazil; Sao Paulo, Brazil",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-15T20:18:34-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8934111002"
-    },
-    {
-      "id": "gh-databricks-8932854002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Enterprise Account Executive - Financial Services",
-      "department": "General",
-      "location": "Remote - New York",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-15T20:17:46-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8932854002"
-    },
-    {
-      "id": "gh-databricks-8931264002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Strategic Core Account Executive - Telco",
-      "department": "General",
-      "location": "Remote - Washington",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-15T20:16:15-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8931264002"
-    },
-    {
-      "id": "gh-databricks-8922732002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Sr. Payroll Analyst",
-      "department": "General",
-      "location": "Remote - California; Remote - New York; San Francisco, California",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-15T20:12:33-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922732002"
-    },
-    {
-      "id": "gh-databricks-8922572002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Sr. Technology Partner Director, Product Partnerships",
-      "department": "General",
-      "location": "Remote - California; Remote - New York",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-15T20:12:30-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8922572002"
-    },
-    {
-      "id": "gh-databricks-8918565002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Sr. Solutions Engineer",
-      "department": "General",
-      "location": "Chicago, Illinois; Remote - California; Remote - New York; United States",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-15T20:10:34-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8918565002"
-    },
-    {
       "id": "gh-stripe-8475690",
       "company": "Stripe",
       "ats": "greenhouse",
@@ -2855,18 +2855,6 @@
       "compensation": "",
       "postedAt": "2026-12-15T09:57:28-05:00",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468947008"
-    },
-    {
-      "id": "ashby-elevenlabs-ec95ed66-4bf5-4821-bc69-96e0b1b54c16",
-      "company": "ElevenLabs",
-      "ats": "ashby",
-      "title": "B2B Marketing - France",
-      "department": "Growth",
-      "location": "France",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-15T09:37:54.666+00:00",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/ec95ed66-4bf5-4821-bc69-96e0b1b54c16"
     },
     {
       "id": "gh-cloudflare-8473213",
@@ -3589,6 +3577,18 @@
       "url": "https://jobs.ashbyhq.com/notion/1bee97c0-721a-43a0-8e76-5b6a28b4ab90"
     },
     {
+      "id": "ashby-elevenlabs-3acbcb5a-605b-4192-baeb-3999004233a6",
+      "company": "ElevenLabs",
+      "ats": "ashby",
+      "title": "Direct Tax Lead",
+      "department": "Finance",
+      "location": "Remote",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-03T01:43:52.916+00:00",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/3acbcb5a-605b-4192-baeb-3999004233a6"
+    },
+    {
       "id": "gh-vercel-6231864004",
       "company": "Vercel",
       "ats": "greenhouse",
@@ -3839,6 +3839,18 @@
       "compensation": "",
       "postedAt": "2026-08-06T19:59:06.175+00:00",
       "url": "https://jobs.ashbyhq.com/linear/5b9997fd-7507-4437-8fd7-14178c99ab5d"
+    },
+    {
+      "id": "gh-vercel-6093255004",
+      "company": "Vercel",
+      "ats": "greenhouse",
+      "title": "Security Engineer, IAM",
+      "department": "General",
+      "location": "Hybrid - San Francisco, New York City",
+      "remote": false,
+      "compensation": "",
+      "postedAt": "2026-12-20T17:05:33-05:00",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6093255004"
     },
     {
       "id": "lever-palantir-f10a06c2-0589-4b4b-8a4d-04deac23c82d",
@@ -4463,18 +4475,6 @@
       "compensation": "",
       "postedAt": "2026-12-14T11:49:03-05:00",
       "url": "https://job-boards.greenhouse.io/vercel/jobs/6236530004"
-    },
-    {
-      "id": "gh-vercel-6282412004",
-      "company": "Vercel",
-      "ats": "greenhouse",
-      "title": "Senior Finance Engineer",
-      "department": "General",
-      "location": "Hybrid - San Francisco",
-      "remote": false,
-      "compensation": "",
-      "postedAt": "2026-12-14T11:45:55-05:00",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6282412004"
     },
     {
       "id": "gh-discord-8950137002",
