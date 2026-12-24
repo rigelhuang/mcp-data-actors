@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T10:26:17.104Z",
+  "generatedAt": "2026-12-24T20:40:33.453Z",
   "sourceCount": 16,
   "healthySources": 16,
   "totalJobs": 400,
@@ -17,7 +17,7 @@
       "company": "Stripe",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 725,
+      "totalAvailable": 724,
       "sampled": 25
     },
     {
@@ -38,21 +38,21 @@
       "company": "Databricks",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 724,
+      "totalAvailable": 720,
       "sampled": 25
     },
     {
       "company": "Cloudflare",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 544,
+      "totalAvailable": 543,
       "sampled": 25
     },
     {
       "company": "Coinbase",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 215,
+      "totalAvailable": 214,
       "sampled": 25
     },
     {
@@ -66,7 +66,7 @@
       "company": "OpenAI",
       "ats": "ashby",
       "status": "OK",
-      "totalAvailable": 885,
+      "totalAvailable": 877,
       "sampled": 25
     },
     {
@@ -80,7 +80,7 @@
       "company": "ElevenLabs",
       "ats": "ashby",
       "status": "OK",
-      "totalAvailable": 70,
+      "totalAvailable": 69,
       "sampled": 25
     },
     {
@@ -215,18 +215,6 @@
       "compensation": "$207K – $352K • Offers Equity",
       "postedAt": "2026-12-22T17:33:05.982+00:00",
       "url": "https://jobs.ashbyhq.com/openai/44bea54b-dcf0-4176-85c6-29e739c711f3"
-    },
-    {
-      "id": "ashby-openai-8c528169-a243-4145-9611-b1455fa269ac",
-      "company": "OpenAI",
-      "ats": "ashby",
-      "title": "Sales Manager, Mid-Market",
-      "department": "Go To Market",
-      "location": "San Francisco",
-      "remote": true,
-      "compensation": "$400K • Offers Equity • Offers Commission",
-      "postedAt": "2026-12-22T06:13:14.297+00:00",
-      "url": "https://jobs.ashbyhq.com/openai/8c528169-a243-4145-9611-b1455fa269ac"
     },
     {
       "id": "ashby-openai-071802bc-4af9-467b-8c64-b111db58eb12",
@@ -503,6 +491,18 @@
       "compensation": "$207K – $335K • Offers Equity",
       "postedAt": "2026-12-18T13:41:57.051+00:00",
       "url": "https://jobs.ashbyhq.com/openai/5bc13791-4083-4ad9-98a3-db868876ddec"
+    },
+    {
+      "id": "ashby-openai-36a746ab-66a6-4f3e-b164-3ca8fa9e0658",
+      "company": "OpenAI",
+      "ats": "ashby",
+      "title": "Senior Counsel, AI Product",
+      "department": "Legal",
+      "location": "Washington, DC",
+      "remote": true,
+      "compensation": "$330K – $366K • Offers Equity",
+      "postedAt": "2026-12-18T02:10:05.997+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/36a746ab-66a6-4f3e-b164-3ca8fa9e0658"
     },
     {
       "id": "ashby-perplexity-f047cb7c-f736-45fd-90fe-731ab61a8264",
@@ -1429,6 +1429,54 @@
       "url": "https://jobs.lever.co/zoox/aa14b0e1-2089-4ce8-b711-c737b8e980f4"
     },
     {
+      "id": "gh-coinbase-8374607",
+      "company": "Coinbase",
+      "ats": "greenhouse",
+      "title": "Senior Product Manager, Simple Trading",
+      "department": "General",
+      "location": "Remote - USA",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-24T14:47:14-05:00",
+      "url": "https://www.coinbase.com/careers/positions/8374607?gh_jid=8374607"
+    },
+    {
+      "id": "gh-databricks-8841962002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Staff Security Engineer, Enterprise Security",
+      "department": "General",
+      "location": "Remote - California; United States",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-24T12:52:22-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8841962002"
+    },
+    {
+      "id": "gh-databricks-8612865002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Sr. Staff Security Software Engineer - Agentic Security Engineering",
+      "department": "General",
+      "location": "Remote - California",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-24T12:52:19-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8612865002"
+    },
+    {
+      "id": "gh-stripe-8016504",
+      "company": "Stripe",
+      "ats": "greenhouse",
+      "title": "GTM Recruiter (Fixed Term)",
+      "department": "General",
+      "location": "Chicago, Atlanta, US-Remote, Toro",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-24T08:44:39-05:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8016504"
+    },
+    {
       "id": "gh-databricks-8876613002",
       "company": "Databricks",
       "ats": "greenhouse",
@@ -1885,18 +1933,6 @@
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8870940002"
     },
     {
-      "id": "gh-databricks-8841962002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Staff Security Engineer, Enterprise Security",
-      "department": "General",
-      "location": "Remote - California; United States",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-22T19:37:17-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8841962002"
-    },
-    {
       "id": "gh-databricks-8831555002",
       "company": "Databricks",
       "ats": "greenhouse",
@@ -1931,18 +1967,6 @@
       "compensation": "",
       "postedAt": "2026-12-22T19:27:06-05:00",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8811715002"
-    },
-    {
-      "id": "gh-databricks-8816440002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Enterprise Account Executive, Federal Civilian",
-      "department": "General",
-      "location": "Remote - Washington D.C.",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-22T19:26:55-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8816440002"
     },
     {
       "id": "gh-cloudflare-8335069",
@@ -2749,18 +2773,6 @@
       "url": "https://www.coinbase.com/careers/positions/8177619?gh_jid=8177619"
     },
     {
-      "id": "gh-coinbase-8088201",
-      "company": "Coinbase",
-      "ats": "greenhouse",
-      "title": "Senior Mobile Engineer, (iOS/Android)",
-      "department": "General",
-      "location": "Remote - USA",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-17T03:02:08-05:00",
-      "url": "https://www.coinbase.com/careers/positions/8088201?gh_jid=8088201"
-    },
-    {
       "id": "ashby-notion-7fd77861-6fe7-45ba-958a-97ebe33f642d",
       "company": "Notion",
       "ats": "ashby",
@@ -3023,18 +3035,6 @@
       "compensation": "",
       "postedAt": "2026-12-15T17:31:53-05:00",
       "url": "https://stripe.com/jobs/search?gh_jid=8445140"
-    },
-    {
-      "id": "gh-stripe-8445145",
-      "company": "Stripe",
-      "ats": "greenhouse",
-      "title": "OpenRouter Developer Product Marketing Manager",
-      "department": "General",
-      "location": "SF, NYC, Seattle, Remote",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-15T17:31:53-05:00",
-      "url": "https://stripe.com/jobs/search?gh_jid=8445145"
     },
     {
       "id": "ashby-elevenlabs-777342d9-9256-4227-8aaa-8bd8e4b6a08b",
