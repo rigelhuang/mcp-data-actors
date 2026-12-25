@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T20:40:33.453Z",
+  "generatedAt": "2026-12-25T10:38:12.759Z",
   "sourceCount": 16,
   "healthySources": 16,
   "totalJobs": 400,
@@ -17,7 +17,7 @@
       "company": "Stripe",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 724,
+      "totalAvailable": 721,
       "sampled": 25
     },
     {
@@ -38,14 +38,14 @@
       "company": "Databricks",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 720,
+      "totalAvailable": 719,
       "sampled": 25
     },
     {
       "company": "Cloudflare",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 543,
+      "totalAvailable": 542,
       "sampled": 25
     },
     {
@@ -66,7 +66,7 @@
       "company": "OpenAI",
       "ats": "ashby",
       "status": "OK",
-      "totalAvailable": 877,
+      "totalAvailable": 878,
       "sampled": 25
     },
     {
@@ -80,7 +80,7 @@
       "company": "ElevenLabs",
       "ats": "ashby",
       "status": "OK",
-      "totalAvailable": 69,
+      "totalAvailable": 66,
       "sampled": 25
     },
     {
@@ -120,6 +120,18 @@
     }
   ],
   "jobs": [
+    {
+      "id": "ashby-openai-3b20d48a-a3a9-47cd-8f59-7a87d00e7e23",
+      "company": "OpenAI",
+      "ats": "ashby",
+      "title": "Head of Strategic Buying Programs",
+      "department": "Go To Market",
+      "location": "San Francisco",
+      "remote": true,
+      "compensation": "$211K – $234K • Offers Equity",
+      "postedAt": "2026-12-24T20:51:28.100+00:00",
+      "url": "https://jobs.ashbyhq.com/openai/3b20d48a-a3a9-47cd-8f59-7a87d00e7e23"
+    },
     {
       "id": "ashby-openai-046e0795-a31d-4436-8cd2-e02b764e36b1",
       "company": "OpenAI",
@@ -491,18 +503,6 @@
       "compensation": "$207K – $335K • Offers Equity",
       "postedAt": "2026-12-18T13:41:57.051+00:00",
       "url": "https://jobs.ashbyhq.com/openai/5bc13791-4083-4ad9-98a3-db868876ddec"
-    },
-    {
-      "id": "ashby-openai-36a746ab-66a6-4f3e-b164-3ca8fa9e0658",
-      "company": "OpenAI",
-      "ats": "ashby",
-      "title": "Senior Counsel, AI Product",
-      "department": "Legal",
-      "location": "Washington, DC",
-      "remote": true,
-      "compensation": "$330K – $366K • Offers Equity",
-      "postedAt": "2026-12-18T02:10:05.997+00:00",
-      "url": "https://jobs.ashbyhq.com/openai/36a746ab-66a6-4f3e-b164-3ca8fa9e0658"
     },
     {
       "id": "ashby-perplexity-f047cb7c-f736-45fd-90fe-731ab61a8264",
@@ -1681,18 +1681,6 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8501492"
     },
     {
-      "id": "gh-stripe-8438352",
-      "company": "Stripe",
-      "ats": "greenhouse",
-      "title": "People Operations Specialist, Offboarding",
-      "department": "General",
-      "location": "Remote - California, US",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-23T06:12:03-05:00",
-      "url": "https://stripe.com/jobs/search?gh_jid=8438352"
-    },
-    {
       "id": "ashby-elevenlabs-0c982eaf-9284-4328-beae-e71eb830deb1",
       "company": "ElevenLabs",
       "ats": "ashby",
@@ -1861,18 +1849,6 @@
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8902939002"
     },
     {
-      "id": "gh-databricks-8886517002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Sr. Solutions Architect - Travel and Hospitality",
-      "department": "General",
-      "location": "Austin, Texas; Chicago, Illinois; Dallas, Texas; Remote - Texas",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-22T19:41:28-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8886517002"
-    },
-    {
       "id": "gh-databricks-8893596002",
       "company": "Databricks",
       "ats": "greenhouse",
@@ -1967,6 +1943,18 @@
       "compensation": "",
       "postedAt": "2026-12-22T19:27:06-05:00",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8811715002"
+    },
+    {
+      "id": "gh-databricks-8816440002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Enterprise Account Executive, Federal Civilian",
+      "department": "General",
+      "location": "Remote - Washington D.C.",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-22T19:26:55-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8816440002"
     },
     {
       "id": "gh-cloudflare-8335069",
@@ -2869,18 +2857,6 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8316059"
     },
     {
-      "id": "gh-stripe-8387814",
-      "company": "Stripe",
-      "ats": "greenhouse",
-      "title": "Deal Strategist",
-      "department": "General",
-      "location": "US Remote",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-16T09:55:19-05:00",
-      "url": "https://stripe.com/jobs/search?gh_jid=8387814"
-    },
-    {
       "id": "gh-stripe-7584016",
       "company": "Stripe",
       "ats": "greenhouse",
@@ -3037,6 +3013,30 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8445140"
     },
     {
+      "id": "gh-stripe-8445145",
+      "company": "Stripe",
+      "ats": "greenhouse",
+      "title": "OpenRouter Developer Product Marketing Manager",
+      "department": "General",
+      "location": "SF, NYC, Seattle, Remote",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-15T17:31:53-05:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8445145"
+    },
+    {
+      "id": "gh-stripe-8445166",
+      "company": "Stripe",
+      "ats": "greenhouse",
+      "title": "OpenRouter Enterprise Product Marketing Manager",
+      "department": "General",
+      "location": "SF, NY, Seattle, Remote",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-15T17:31:53-05:00",
+      "url": "https://stripe.com/jobs/search?gh_jid=8445166"
+    },
+    {
       "id": "ashby-elevenlabs-777342d9-9256-4227-8aaa-8bd8e4b6a08b",
       "company": "ElevenLabs",
       "ats": "ashby",
@@ -3107,30 +3107,6 @@
       "compensation": "",
       "postedAt": "2026-12-15T09:57:28-05:00",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5468947008"
-    },
-    {
-      "id": "ashby-elevenlabs-71b1f886-593a-43a3-86db-1ab8e2a83496",
-      "company": "ElevenLabs",
-      "ats": "ashby",
-      "title": "Public Sector Partnerships - US",
-      "department": "Legal",
-      "location": "United States",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-14T23:13:04.689+00:00",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/71b1f886-593a-43a3-86db-1ab8e2a83496"
-    },
-    {
-      "id": "ashby-elevenlabs-445bbe06-55ea-4bce-ac3c-2f4b85841872",
-      "company": "ElevenLabs",
-      "ats": "ashby",
-      "title": "Public Sector Partnerships - Australia",
-      "department": "Legal",
-      "location": "Australia",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-14T23:12:55.849+00:00",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/445bbe06-55ea-4bce-ac3c-2f4b85841872"
     },
     {
       "id": "ashby-elevenlabs-a787e8ee-f1c4-422d-95f8-61ffd4eefb95",
@@ -3433,18 +3409,6 @@
       "url": "https://jobs.ashbyhq.com/notion/dece89c1-a9b0-4dff-81ba-14f1b248a4de"
     },
     {
-      "id": "ashby-elevenlabs-cf173c80-b9b9-4e27-85fa-a26c68693ea9",
-      "company": "ElevenLabs",
-      "ats": "ashby",
-      "title": "Production Manager (English Speaking)",
-      "department": "Engineering & Product",
-      "location": "United States",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-08T17:11:31.051+00:00",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/cf173c80-b9b9-4e27-85fa-a26c68693ea9"
-    },
-    {
       "id": "gh-discord-8948573002",
       "company": "Discord",
       "ats": "greenhouse",
@@ -3731,6 +3695,42 @@
       "compensation": "",
       "postedAt": "2026-11-10T18:14:08.778+00:00",
       "url": "https://jobs.ashbyhq.com/linear/af8d37e8-624a-4f2c-af53-c599b97192a3"
+    },
+    {
+      "id": "ashby-elevenlabs-71992118-5b37-4a4a-a862-99e82e02916f",
+      "company": "ElevenLabs",
+      "ats": "ashby",
+      "title": "Website Growth Engineer",
+      "department": "Engineering & Product",
+      "location": "London",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-11-09T14:33:55.263+00:00",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/71992118-5b37-4a4a-a862-99e82e02916f"
+    },
+    {
+      "id": "ashby-elevenlabs-2a99d0a0-adae-41b5-a7ef-f1d3faee60a7",
+      "company": "ElevenLabs",
+      "ats": "ashby",
+      "title": "Site Reliability Engineer",
+      "department": "Engineering & Product",
+      "location": "United Kingdom",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-11-02T20:40:59.147+00:00",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/2a99d0a0-adae-41b5-a7ef-f1d3faee60a7"
+    },
+    {
+      "id": "ashby-elevenlabs-1b90a2b2-1352-458d-b2b7-3900f6e02df5",
+      "company": "ElevenLabs",
+      "ats": "ashby",
+      "title": "Mobile Engineer - ElevenMusic",
+      "department": "Engineering & Product",
+      "location": "Remote",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-11-02T11:27:20.294+00:00",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/1b90a2b2-1352-458d-b2b7-3900f6e02df5"
     },
     {
       "id": "ashby-linear-41b3ed5c-f7a0-40b7-8a77-4952868c3d47",
