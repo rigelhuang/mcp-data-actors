@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T19:26:25.222Z",
+  "generatedAt": "2026-12-27T10:20:33.164Z",
   "sourceCount": 16,
   "healthySources": 16,
   "totalJobs": 400,
@@ -38,14 +38,14 @@
       "company": "Databricks",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 719,
+      "totalAvailable": 717,
       "sampled": 25
     },
     {
       "company": "Cloudflare",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 542,
+      "totalAvailable": 541,
       "sampled": 25
     },
     {
@@ -73,7 +73,7 @@
       "company": "Perplexity",
       "ats": "ashby",
       "status": "OK",
-      "totalAvailable": 152,
+      "totalAvailable": 153,
       "sampled": 25
     },
     {
@@ -115,11 +115,23 @@
       "company": "Zoox",
       "ats": "lever",
       "status": "OK",
-      "totalAvailable": 286,
+      "totalAvailable": 284,
       "sampled": 25
     }
   ],
   "jobs": [
+    {
+      "id": "ashby-perplexity-e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2",
+      "company": "Perplexity",
+      "ats": "ashby",
+      "title": "AI Insights Lead",
+      "department": "Finance",
+      "location": "San Francisco",
+      "remote": true,
+      "compensation": "$250K – $350K • Offers Equity",
+      "postedAt": "2026-12-26T23:09:57.263+00:00",
+      "url": "https://jobs.ashbyhq.com/Perplexity/e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2"
+    },
     {
       "id": "ashby-openai-3b20d48a-a3a9-47cd-8f59-7a87d00e7e23",
       "company": "OpenAI",
@@ -1009,18 +1021,6 @@
       "url": "https://jobs.ashbyhq.com/Perplexity/4c316774-abea-47d9-b681-5fdc005e4229"
     },
     {
-      "id": "ashby-perplexity-5149f625-1c76-4ca1-b076-7b81ed23c758",
-      "company": "Perplexity",
-      "ats": "ashby",
-      "title": "Member of Technical Staff (Cybersecurity Solutions Architect)",
-      "department": "Security",
-      "location": "San Francisco",
-      "remote": true,
-      "compensation": "$250K – $350K • Offers Equity",
-      "postedAt": "2026-11-16T10:25:40.822+00:00",
-      "url": "https://jobs.ashbyhq.com/Perplexity/5149f625-1c76-4ca1-b076-7b81ed23c758"
-    },
-    {
       "id": "ashby-linear-eac7f181-d658-4943-9430-51bae2bcd110",
       "company": "Linear",
       "ats": "ashby",
@@ -1357,18 +1357,6 @@
       "url": "https://jobs.lever.co/zoox/29cc39d1-823c-4789-a1ab-2d18e6f072fa"
     },
     {
-      "id": "lever-zoox-af04aa80-f65b-4a76-9cc8-cd5b8a4a75ef",
-      "company": "Zoox",
-      "ats": "lever",
-      "title": "Manager, Ground Operations Training",
-      "department": "Fleet Operations",
-      "location": "Foster City, CA",
-      "remote": false,
-      "compensation": "USD 165,000-200,000/per-year-salary",
-      "postedAt": "2026-12-18T22:47:50.031Z",
-      "url": "https://jobs.lever.co/zoox/af04aa80-f65b-4a76-9cc8-cd5b8a4a75ef"
-    },
-    {
       "id": "lever-zoox-eb0e60e7-cafb-4bd5-a93f-6184dc0dffec",
       "company": "Zoox",
       "ats": "lever",
@@ -1427,6 +1415,30 @@
       "compensation": "USD 195,000-301,000/per-year-salary",
       "postedAt": "2026-12-17T18:21:45.253Z",
       "url": "https://jobs.lever.co/zoox/aa14b0e1-2089-4ce8-b711-c737b8e980f4"
+    },
+    {
+      "id": "lever-zoox-336cf454-6cd2-4ebe-9bac-993c970dc6eb",
+      "company": "Zoox",
+      "ats": "lever",
+      "title": "Senior Team Lead, Vehicle Technicians (1st Shift)",
+      "department": "Fleet Operations",
+      "location": "San Diego, CA",
+      "remote": false,
+      "compensation": "USD 49-67/per-hour-wage",
+      "postedAt": "2026-12-17T17:10:00.542Z",
+      "url": "https://jobs.lever.co/zoox/336cf454-6cd2-4ebe-9bac-993c970dc6eb"
+    },
+    {
+      "id": "gh-databricks-8503068002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Manager - FDE (Forward Deployed Engineering)",
+      "department": "General",
+      "location": "Remote - India",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-26T23:12:51-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8503068002"
     },
     {
       "id": "gh-coinbase-8374607",
@@ -1943,18 +1955,6 @@
       "compensation": "",
       "postedAt": "2026-12-22T19:27:06-05:00",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8811715002"
-    },
-    {
-      "id": "gh-databricks-8816440002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Enterprise Account Executive, Federal Civilian",
-      "department": "General",
-      "location": "Remote - Washington D.C.",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-22T19:26:55-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8816440002"
     },
     {
       "id": "gh-cloudflare-8335069",
