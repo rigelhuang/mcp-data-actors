@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T10:20:33.164Z",
+  "generatedAt": "2026-12-27T19:49:36.607Z",
   "sourceCount": 16,
   "healthySources": 16,
   "totalJobs": 400,
@@ -17,7 +17,7 @@
       "company": "Stripe",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 721,
+      "totalAvailable": 722,
       "sampled": 25
     },
     {
@@ -38,14 +38,14 @@
       "company": "Databricks",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 717,
+      "totalAvailable": 716,
       "sampled": 25
     },
     {
       "company": "Cloudflare",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 541,
+      "totalAvailable": 540,
       "sampled": 25
     },
     {
@@ -66,7 +66,7 @@
       "company": "OpenAI",
       "ats": "ashby",
       "status": "OK",
-      "totalAvailable": 878,
+      "totalAvailable": 877,
       "sampled": 25
     },
     {
