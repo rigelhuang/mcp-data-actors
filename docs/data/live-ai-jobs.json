@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T19:49:36.607Z",
+  "generatedAt": "2026-12-28T11:35:41.111Z",
   "sourceCount": 16,
   "healthySources": 16,
   "totalJobs": 400,
@@ -10,14 +10,14 @@
       "company": "Anthropic",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 738,
+      "totalAvailable": 737,
       "sampled": 25
     },
     {
       "company": "Stripe",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 722,
+      "totalAvailable": 721,
       "sampled": 25
     },
     {
@@ -80,7 +80,7 @@
       "company": "ElevenLabs",
       "ats": "ashby",
       "status": "OK",
-      "totalAvailable": 66,
+      "totalAvailable": 63,
       "sampled": 25
     },
     {
@@ -3037,30 +3037,6 @@
       "url": "https://stripe.com/jobs/search?gh_jid=8445166"
     },
     {
-      "id": "ashby-elevenlabs-777342d9-9256-4227-8aaa-8bd8e4b6a08b",
-      "company": "ElevenLabs",
-      "ats": "ashby",
-      "title": "Full-Stack Engineer (Backend Leaning) - Poland",
-      "department": "Engineering & Product",
-      "location": "Poland",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-15T17:17:39.971+00:00",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b"
-    },
-    {
-      "id": "ashby-elevenlabs-ee02db36-19e1-4a0c-9b74-4cc8cda524df",
-      "company": "ElevenLabs",
-      "ats": "ashby",
-      "title": "Full-Stack Engineer (Front-End Leaning) - Poland",
-      "department": "Engineering & Product",
-      "location": "Poland",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-15T17:17:28.335+00:00",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/ee02db36-19e1-4a0c-9b74-4cc8cda524df"
-    },
-    {
       "id": "ashby-elevenlabs-44f6bfc2-f5c3-45ff-98a2-229be504914b",
       "company": "ElevenLabs",
       "ats": "ashby",
@@ -3227,18 +3203,6 @@
       "compensation": "",
       "postedAt": "2026-12-11T12:21:13-05:00",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446776008"
-    },
-    {
-      "id": "ashby-elevenlabs-4ea0ae60-6d14-46e7-b4b9-73afc03011fb",
-      "company": "ElevenLabs",
-      "ats": "ashby",
-      "title": "Customer Incident Response Manager",
-      "department": "Revenue",
-      "location": "Remote",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-10T20:59:38.226+00:00",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/4ea0ae60-6d14-46e7-b4b9-73afc03011fb"
     },
     {
       "id": "ashby-notion-05e1df5d-7488-4770-a4a9-4d6eb3f1ef83",
@@ -3731,6 +3695,42 @@
       "compensation": "",
       "postedAt": "2026-11-02T11:27:20.294+00:00",
       "url": "https://jobs.ashbyhq.com/ElevenLabs/1b90a2b2-1352-458d-b2b7-3900f6e02df5"
+    },
+    {
+      "id": "ashby-elevenlabs-3abf96ca-2937-4290-9d23-5208aece08b2",
+      "company": "ElevenLabs",
+      "ats": "ashby",
+      "title": "Full-Stack Engineer - Ads Engine",
+      "department": "Engineering & Product",
+      "location": "Remote",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-11-02T05:31:03.633+00:00",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/3abf96ca-2937-4290-9d23-5208aece08b2"
+    },
+    {
+      "id": "ashby-elevenlabs-e7b83599-1b70-4830-85da-7132b99a3b57",
+      "company": "ElevenLabs",
+      "ats": "ashby",
+      "title": "Senior Accountant",
+      "department": "Finance",
+      "location": "Poland",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-11-01T22:20:11.945+00:00",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/e7b83599-1b70-4830-85da-7132b99a3b57"
+    },
+    {
+      "id": "ashby-elevenlabs-34dbe44c-9815-40b2-81f4-91c607fd84b2",
+      "company": "ElevenLabs",
+      "ats": "ashby",
+      "title": "Full-Stack Engineer - ElevenCreative Enterprise",
+      "department": "Engineering & Product",
+      "location": "Remote",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-10-29T12:53:03.378+00:00",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/34dbe44c-9815-40b2-81f4-91c607fd84b2"
     },
     {
       "id": "ashby-linear-41b3ed5c-f7a0-40b7-8a77-4952868c3d47",
