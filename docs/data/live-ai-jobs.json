@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T11:01:59.835Z",
+  "generatedAt": "2026-12-29T21:50:46.263Z",
   "sourceCount": 16,
   "healthySources": 16,
   "totalJobs": 400,
@@ -24,7 +24,7 @@
       "company": "Vercel",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 81,
+      "totalAvailable": 82,
       "sampled": 25
     },
     {
@@ -38,14 +38,14 @@
       "company": "Databricks",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 695,
+      "totalAvailable": 686,
       "sampled": 25
     },
     {
       "company": "Cloudflare",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 536,
+      "totalAvailable": 534,
       "sampled": 25
     },
     {
@@ -80,7 +80,7 @@
       "company": "ElevenLabs",
       "ats": "ashby",
       "status": "OK",
-      "totalAvailable": 65,
+      "totalAvailable": 67,
       "sampled": 25
     },
     {
@@ -1429,6 +1429,42 @@
       "url": "https://jobs.lever.co/zoox/336cf454-6cd2-4ebe-9bac-993c970dc6eb"
     },
     {
+      "id": "gh-vercel-5788954004",
+      "company": "Vercel",
+      "ats": "greenhouse",
+      "title": "Software Engineer, Trust & Safety",
+      "department": "General",
+      "location": "Remote - United States",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-29T16:08:24-05:00",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/5788954004"
+    },
+    {
+      "id": "ashby-elevenlabs-0a4415c0-d16e-4ae2-9e65-1c77f9dbdedf",
+      "company": "ElevenLabs",
+      "ats": "ashby",
+      "title": "Global Healthcare Industry Lead",
+      "department": "Revenue",
+      "location": "United States",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-29T15:08:20.570+00:00",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/0a4415c0-d16e-4ae2-9e65-1c77f9dbdedf"
+    },
+    {
+      "id": "ashby-elevenlabs-8087977b-f97b-489e-b144-c9444e3d04ad",
+      "company": "ElevenLabs",
+      "ats": "ashby",
+      "title": "Global Banking & Financial Services Industry Lead",
+      "department": "Revenue",
+      "location": "United States",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-29T15:08:09.218+00:00",
+      "url": "https://jobs.ashbyhq.com/ElevenLabs/8087977b-f97b-489e-b144-c9444e3d04ad"
+    },
+    {
       "id": "ashby-elevenlabs-777342d9-9256-4227-8aaa-8bd8e4b6a08b",
       "company": "ElevenLabs",
       "ats": "ashby",
@@ -1801,18 +1837,6 @@
       "url": "https://www.coinbase.com/careers/positions/8206668?gh_jid=8206668"
     },
     {
-      "id": "gh-databricks-8927380002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Sr. Specialist Solutions Architect - AI Natives",
-      "department": "General",
-      "location": "Remote - California; San Francisco, California; West Coast - United States",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-22T20:22:21-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8927380002"
-    },
-    {
       "id": "gh-databricks-8979905002",
       "company": "Databricks",
       "ats": "greenhouse",
@@ -2027,6 +2051,18 @@
       "compensation": "",
       "postedAt": "2026-12-22T19:34:46-05:00",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823788002"
+    },
+    {
+      "id": "gh-databricks-8811715002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Senior Staff Security Assurance Engineer - Public Sector",
+      "department": "General",
+      "location": "Remote - Virginia; Remote - Washington D.C.; United States",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-22T19:27:06-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8811715002"
     },
     {
       "id": "gh-cloudflare-8335069",
@@ -2615,18 +2651,6 @@
       "compensation": "",
       "postedAt": "2026-12-17T18:42:28-05:00",
       "url": "https://www.coinbase.com/careers/positions/8432019?gh_jid=8432019"
-    },
-    {
-      "id": "gh-vercel-5788954004",
-      "company": "Vercel",
-      "ats": "greenhouse",
-      "title": "Software Engineer, Trust & Safety",
-      "department": "General",
-      "location": "Remote - United States",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-17T17:05:38-05:00",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/5788954004"
     },
     {
       "id": "gh-coinbase-8432016",
@@ -3721,30 +3745,6 @@
       "url": "https://jobs.ashbyhq.com/ElevenLabs/2a99d0a0-adae-41b5-a7ef-f1d3faee60a7"
     },
     {
-      "id": "ashby-elevenlabs-1b90a2b2-1352-458d-b2b7-3900f6e02df5",
-      "company": "ElevenLabs",
-      "ats": "ashby",
-      "title": "Mobile Engineer - ElevenMusic",
-      "department": "Engineering & Product",
-      "location": "Remote",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-11-02T11:27:20.294+00:00",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/1b90a2b2-1352-458d-b2b7-3900f6e02df5"
-    },
-    {
-      "id": "ashby-elevenlabs-3abf96ca-2937-4290-9d23-5208aece08b2",
-      "company": "ElevenLabs",
-      "ats": "ashby",
-      "title": "Full-Stack Engineer - Ads Engine",
-      "department": "Engineering & Product",
-      "location": "Remote",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-11-02T05:31:03.633+00:00",
-      "url": "https://jobs.ashbyhq.com/ElevenLabs/3abf96ca-2937-4290-9d23-5208aece08b2"
-    },
-    {
       "id": "ashby-linear-41b3ed5c-f7a0-40b7-8a77-4952868c3d47",
       "company": "Linear",
       "ats": "ashby",
@@ -3839,6 +3839,30 @@
       "compensation": "",
       "postedAt": "2026-08-06T19:59:03.067+00:00",
       "url": "https://jobs.ashbyhq.com/linear/b32de590-06ce-47d4-8994-66b936df908d"
+    },
+    {
+      "id": "gh-vercel-5649459004",
+      "company": "Vercel",
+      "ats": "greenhouse",
+      "title": "Software Engineer, Trust & Safety",
+      "department": "General",
+      "location": "Hybrid - San Francisco, New York City",
+      "remote": false,
+      "compensation": "",
+      "postedAt": "2026-12-29T16:08:24-05:00",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/5649459004"
+    },
+    {
+      "id": "gh-vercel-6308512004",
+      "company": "Vercel",
+      "ats": "greenhouse",
+      "title": "Anti-Abuse Automation Engineer, Trust & Safety",
+      "department": "General",
+      "location": "Hybrid - San Francisco",
+      "remote": false,
+      "compensation": "",
+      "postedAt": "2026-12-29T16:07:29-05:00",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6308512004"
     },
     {
       "id": "gh-discord-8992991002",
@@ -4019,18 +4043,6 @@
       "compensation": "",
       "postedAt": "2026-12-17T17:12:21-05:00",
       "url": "https://job-boards.greenhouse.io/vercel/jobs/6297106004"
-    },
-    {
-      "id": "gh-vercel-5649459004",
-      "company": "Vercel",
-      "ats": "greenhouse",
-      "title": "Software Engineer, Trust & Safety",
-      "department": "General",
-      "location": "Hybrid - San Francisco, New York City",
-      "remote": false,
-      "compensation": "",
-      "postedAt": "2026-12-17T17:05:35-05:00",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/5649459004"
     },
     {
       "id": "lever-palantir-3fad64c5-8560-483b-a73e-c34dec2fda7b",
@@ -4523,18 +4535,6 @@
       "compensation": "",
       "postedAt": "2026-12-14T12:04:44-05:00",
       "url": "https://job-boards.greenhouse.io/vercel/jobs/5855000004"
-    },
-    {
-      "id": "gh-vercel-6242244004",
-      "company": "Vercel",
-      "ats": "greenhouse",
-      "title": "Software Engineer, Connect",
-      "department": "General",
-      "location": "Hybrid - San Francisco",
-      "remote": false,
-      "compensation": "",
-      "postedAt": "2026-12-14T11:54:25-05:00",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/6242244004"
     },
     {
       "id": "gh-discord-8950137002",
