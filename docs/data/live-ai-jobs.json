@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:13:00.114Z",
+  "generatedAt": "2026-12-29T11:01:59.835Z",
   "sourceCount": 16,
   "healthySources": 16,
   "totalJobs": 400,
@@ -10,7 +10,7 @@
       "company": "Anthropic",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 738,
+      "totalAvailable": 737,
       "sampled": 25
     },
     {
@@ -38,7 +38,7 @@
       "company": "Databricks",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 701,
+      "totalAvailable": 695,
       "sampled": 25
     },
     {
@@ -52,7 +52,7 @@
       "company": "Coinbase",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 213,
+      "totalAvailable": 211,
       "sampled": 25
     },
     {
