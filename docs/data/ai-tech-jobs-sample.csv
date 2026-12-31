@@ -1,4 +1,7 @@
 Company,ATS,Title,Department,Location,Remote,Compensation,PostedAt,ApplyURL
+Perplexity,ashby,"Regional Sales Director, Enterprise Expansion",Sales,New York City,Yes,$400K – $450K • Offers Equity,2026-12-31T18:19:10.269+00:00,https://jobs.ashbyhq.com/Perplexity/72c3d982-2a58-4ef0-8d1b-d9cbcb7f6539
+Perplexity,ashby,Enterprise Account Manager,Sales,New York City,Yes,$200K – $370K • Offers Equity • Offers Commission,2026-12-31T18:18:00.793+00:00,https://jobs.ashbyhq.com/Perplexity/2d9bdfe6-7dba-4888-a3ce-21b00b5b82de
+Perplexity,ashby,Commercial Account Manager,Sales,New York City,Yes,$180K – $230K • Offers Equity,2026-12-31T18:16:27.265+00:00,https://jobs.ashbyhq.com/Perplexity/02f2a323-29f1-4b87-a27f-50f809e61f89
 OpenAI,ashby,"Deal Operations, AMER",Go To Market,New York City,Yes,$211K – $234K • Offers Equity,2026-12-29T23:21:03.392+00:00,https://jobs.ashbyhq.com/openai/f05882b9-9e4c-403a-84ce-3afc0a4c55ca
 Perplexity,ashby,AI Insights Lead,Finance,San Francisco,Yes,$250K – $350K • Offers Equity,2026-12-26T23:09:57.263+00:00,https://jobs.ashbyhq.com/Perplexity/e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2
 OpenAI,ashby,Head of Strategic Buying Programs,Go To Market,San Francisco,Yes,$211K – $234K • Offers Equity,2026-12-24T20:51:28.100+00:00,https://jobs.ashbyhq.com/openai/3b20d48a-a3a9-47cd-8f59-7a87d00e7e23
@@ -71,9 +74,6 @@ Perplexity,ashby,Customer Marketing Manager,Marketing & Communications,San Franc
 Perplexity,ashby,Member of Technical Staff (Perplexity Frontier Research),AI Research & Systems,New York City,Yes,$250K – $550K • Offers Equity,2026-11-25T19:22:40.432+00:00,https://jobs.ashbyhq.com/Perplexity/849874fd-ccb4-4d7e-8551-29c5a418e2c7
 Perplexity,ashby,"Regional Sales Director, Legal",Sales,New York City,Yes,$380K – $450K • Offers Equity,2026-11-20T23:41:54.026+00:00,https://jobs.ashbyhq.com/Perplexity/179dfb70-1190-4e92-9f9a-a63218d36ca4
 Perplexity,ashby,"Enterprise Account Executive, Legal",Sales,New York City,Yes,$240K – $400K • Offers Equity • Offers Commission,2026-11-17T01:02:05.367+00:00,https://jobs.ashbyhq.com/Perplexity/15829848-2f10-4130-9409-415bafe0a028
-Perplexity,ashby,Enterprise Account Manager,Sales,San Francisco,Yes,$200K – $370K • Offers Equity • Offers Commission,2026-11-17T00:58:23.654+00:00,https://jobs.ashbyhq.com/Perplexity/e148b984-eafe-48fa-a679-78a55d371f37
-Perplexity,ashby,Strategic Sourcing Lead,Finance,San Francisco,Yes,$190K – $240K • Offers Equity,2026-11-16T17:43:57.110+00:00,https://jobs.ashbyhq.com/Perplexity/ba95ea8c-9aad-4152-925c-df08d6a90c0f
-Perplexity,ashby,Member of Technical Staff (Enterprise Security Engineer),Security,San Francisco,Yes,$250K – $350K,2026-11-16T10:55:20.253+00:00,https://jobs.ashbyhq.com/Perplexity/4c316774-abea-47d9-b681-5fdc005e4229
 Linear,ashby,Mobile Product Designer,Product,North America,Yes,"$220,000 – $268,250 • Offers Equity",2026-08-03T19:57:33.020+00:00,https://jobs.ashbyhq.com/linear/eac7f181-d658-4943-9430-51bae2bcd110
 Linear,ashby,Product Marketing Manager,Product,London,Yes,$145K – $192.5K • Offers Equity,2026-07-01T19:02:18.122+00:00,https://jobs.ashbyhq.com/linear/b3346acf-44be-4565-b1c0-10d482d3ad4e
 Linear,ashby,Product Marketing Manager,Product,North America,Yes,$145K – $192.5K • Offers Equity,2026-06-30T20:17:43.790+00:00,https://jobs.ashbyhq.com/linear/c0abc97e-b4d7-4ad7-bd13-bc40f4023227
@@ -108,12 +108,16 @@ Zoox,lever,"Director, Supplier Quality and Industrialization",Supply Chain Quali
 Zoox,lever,"Senior Technical Program Manager, Manufacturing Operations",Manufacturing Operations,"Foster City, CA",No,"USD 193,000-230,000/per-year-salary",2026-12-17T21:38:13.140Z,https://jobs.lever.co/zoox/e7752a49-0a9f-42e0-a657-78e1c8c455f0
 Zoox,lever,Senior/Staff Embedded Software Engineer,Advanced Hardware Engineering,"Foster City, CA",No,"USD 195,000-301,000/per-year-salary",2026-12-17T18:21:45.253Z,https://jobs.lever.co/zoox/aa14b0e1-2089-4ce8-b711-c737b8e980f4
 Zoox,lever,"Senior Team Lead, Vehicle Technicians (1st Shift)",Fleet Operations,"San Diego, CA",No,USD 49-67/per-hour-wage,2026-12-17T17:10:00.542Z,https://jobs.lever.co/zoox/336cf454-6cd2-4ebe-9bac-993c970dc6eb
+Anthropic,greenhouse,"Staff Software Engineer, GTM AI Engineering",General,"Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA",Yes,,2026-12-31T14:41:56-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5390966008
+Anthropic,greenhouse,"Anthropic Fellows Program, The Anthropic Institute (Economics & Policy)",General,"London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA",Yes,,2026-12-31T14:39:45-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5183053008
+Anthropic,greenhouse,"Anthropic Fellows Program, ML Systems & Reinforcement Learning",General,"London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA",Yes,,2026-12-31T13:59:39-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5183051008
+Anthropic,greenhouse,"Anthropic Fellows Program, AI Safety & Security",General,"London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA",Yes,,2026-12-31T13:57:13-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5183044008
+Coinbase,greenhouse,"Senior Software Engineer, Native Mobile - International",General,Remote - Singapore,Yes,,2026-12-31T12:49:54-05:00,https://www.coinbase.com/careers/positions/8349028?gh_jid=8349028
 Databricks,greenhouse,Manager - FDE (Forward Deployed Engineering),General,Remote - India,Yes,,2026-12-30T21:54:37-05:00,https://databricks.com/company/careers/open-positions/job?gh_jid=9004186002
 Cloudflare,greenhouse,"Senior Solutions Engineer, Cloudflare One (SASE/SSE) - Brazil",General,Distributed,Yes,,2026-12-30T14:41:00-05:00,https://boards.greenhouse.io/cloudflare/jobs/8415399?gh_jid=8415399
 Databricks,greenhouse,Enterprise Account Executive - Financial Services,General,Remote - Illinois; Remote - New York; Remote - Texas,Yes,,2026-12-30T14:09:37-05:00,https://databricks.com/company/careers/open-positions/job?gh_jid=8893596002
 Databricks,greenhouse,Sr Manager - FDE (Forward Deployed Engineering),General,Remote - India,Yes,,2026-12-29T23:02:14-05:00,https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002
 Cloudflare,greenhouse,Head of Developer GTM,General,Distributed,Yes,,2026-12-29T19:26:02-05:00,https://boards.greenhouse.io/cloudflare/jobs/8415925?gh_jid=8415925
-Vercel,greenhouse,"Software Engineer, Trust & Safety",General,Remote - United States,Yes,,2026-12-29T16:08:24-05:00,https://job-boards.greenhouse.io/vercel/jobs/5788954004
 ElevenLabs,ashby,Global Healthcare Industry Lead,Revenue,United States,Yes,,2026-12-29T15:08:20.570+00:00,https://jobs.ashbyhq.com/ElevenLabs/0a4415c0-d16e-4ae2-9e65-1c77f9dbdedf
 ElevenLabs,ashby,Global Banking & Financial Services Industry Lead,Revenue,United States,Yes,,2026-12-29T15:08:09.218+00:00,https://jobs.ashbyhq.com/ElevenLabs/8087977b-f97b-489e-b144-c9444e3d04ad
 ElevenLabs,ashby,Full-Stack Engineer (Backend Leaning) - Poland,Engineering & Product,Poland,Yes,,2026-12-28T21:28:35.407+00:00,https://jobs.ashbyhq.com/ElevenLabs/777342d9-9256-4227-8aaa-8bd8e4b6a08b
@@ -175,7 +179,6 @@ Cloudflare,greenhouse,"Forward Deployed Engineer, Professional Services - Zero T
 Cloudflare,greenhouse,"Forward Deployed Engineer, Professional Services - App Services & Dev - Hebrew speaking",General,Distributed,Yes,,2026-12-22T10:02:43-05:00,https://boards.greenhouse.io/cloudflare/jobs/8473256?gh_jid=8473256
 Coinbase,greenhouse,"Senior Engineering Manager, Coinbase Business",General,Remote - USA,Yes,,2026-12-22T09:58:24-05:00,https://www.coinbase.com/careers/positions/8507347?gh_jid=8507347
 Cloudflare,greenhouse,"Forward Deployed Engineer, Professional Services - App Services & Dev",General,Distributed,Yes,,2026-12-22T09:57:43-05:00,https://boards.greenhouse.io/cloudflare/jobs/8472824?gh_jid=8472824
-Anthropic,greenhouse,"Anthropic Fellows Program, AI Safety & Security",General,"London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA",Yes,,2026-12-22T02:35:42-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5183044008
 Notion,ashby,Outcomes Architect,Outcomes Architect,"Sydney, Australia",Yes,,2026-12-22T01:40:17.938+00:00,https://jobs.ashbyhq.com/notion/a944b470-18fc-4f78-985e-b1160d4cb882
 Notion,ashby,"GTM Recruiting Lead, APAC",People,Singapore,Yes,,2026-12-21T23:37:55.062+00:00,https://jobs.ashbyhq.com/notion/9707e41b-35f5-4262-8fbc-ea3d0cce715f
 Stripe,greenhouse,"Program Manager, Deal Operations",General,US-Remote,Yes,,2026-12-21T21:01:17-05:00,https://stripe.com/jobs/search?gh_jid=8209633
@@ -227,7 +230,6 @@ Coinbase,greenhouse,"Senior Machine Learning Engineer, CX",General,Remote - USA,
 Cloudflare,greenhouse,"Senior Customer Engineer - Montreal, QC",General,Distributed,Yes,,2026-12-17T09:31:06-05:00,https://boards.greenhouse.io/cloudflare/jobs/8335624?gh_jid=8335624
 Cloudflare,greenhouse,"Customer Engineer, Majors",General,Distributed,Yes,,2026-12-17T08:14:24-05:00,https://boards.greenhouse.io/cloudflare/jobs/8497989?gh_jid=8497989
 Coinbase,greenhouse,Threat Intelligence Platform Engineer,General,Remote - USA,Yes,,2026-12-17T03:02:12-05:00,https://www.coinbase.com/careers/positions/8177619?gh_jid=8177619
-Coinbase,greenhouse,"Senior Mobile Engineer, (iOS/Android)",General,Remote - USA,Yes,,2026-12-17T03:02:08-05:00,https://www.coinbase.com/careers/positions/8088201?gh_jid=8088201
 Notion,ashby,Video Lead,Marketing,"San Francisco, California",Yes,,2026-12-17T01:43:25.133+00:00,https://jobs.ashbyhq.com/notion/7fd77861-6fe7-45ba-958a-97ebe33f642d
 Notion,ashby,"Internal Communications Lead, EPD",Storytelling,"San Francisco, California",Yes,,2026-12-16T22:39:01.143+00:00,https://jobs.ashbyhq.com/notion/fa8774a1-cf25-4837-913f-a295d1aa93da
 Anthropic,greenhouse,"Global Head of Design, Engineering, and Construction",General,"Remote-Friendly (Travel Required), United States",Yes,,2026-12-16T14:37:20-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5511457008
@@ -237,8 +239,6 @@ Stripe,greenhouse,"GTM Business Operations, Manager",General,"Chicago, Remote",Y
 Cloudflare,greenhouse,Senior Customer Engineer - Saskatchewan / Manitoba,General,Distributed,Yes,,2026-12-16T11:42:00-05:00,https://boards.greenhouse.io/cloudflare/jobs/8327965?gh_jid=8327965
 Stripe,greenhouse,"Account Executive, Product Sales (Terminal), Enterprise",General,"US-SF, US-NY, US-Remote",Yes,,2026-12-16T10:49:24-05:00,https://stripe.com/jobs/search?gh_jid=8316059
 Stripe,greenhouse,Event Strategy & Operations Manager,General,"San Francisco, Seattle, New York, Chicago, Remote in the US",Yes,,2026-12-16T09:47:53-05:00,https://stripe.com/jobs/search?gh_jid=7584016
-Anthropic,greenhouse,"Anthropic Fellows Program, ML Systems & Reinforcement Learning",General,"London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA",Yes,,2026-12-16T03:10:06-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5183051008
-Anthropic,greenhouse,"Anthropic Fellows Program, The Anthropic Institute (Economics & Policy)",General,"London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA",Yes,,2026-12-16T03:09:49-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5183053008
 Cloudflare,greenhouse,Principal Sales Compensation & Strategy Manager,General,Remote,Yes,,2026-12-16T00:02:52-05:00,https://boards.greenhouse.io/cloudflare/jobs/8461146?gh_jid=8461146
 Cloudflare,greenhouse,Senior Product Manager - Zero-Day Protection,General,Distributed,Yes,,2026-12-16T00:02:50-05:00,https://boards.greenhouse.io/cloudflare/jobs/8346327?gh_jid=8346327
 Cloudflare,greenhouse,"Senior Specialist Solutions Engineer, Cloudflare One - Russian or Hebrew speaking",General,Distributed,Yes,,2026-12-16T00:02:50-05:00,https://boards.greenhouse.io/cloudflare/jobs/8264043?gh_jid=8264043
@@ -266,7 +266,6 @@ Anthropic,greenhouse,Data Center Electrical Engineer,General,"Remote-Friendly (T
 Anthropic,greenhouse,"Product Designer, Growth",General,"New York City, NY; Remote-Friendly (Travel Required), United States; San Francisco, CA; Seattle, WA",Yes,,2026-12-11T12:21:13-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5446776008
 Notion,ashby,Staff Accountant,Finance,"San Francisco, California",Yes,,2026-12-10T19:23:32.437+00:00,https://jobs.ashbyhq.com/notion/05e1df5d-7488-4770-a4a9-4d6eb3f1ef83
 Anthropic,greenhouse,Staff / Senior Physical Security Systems Engineer,General,"Remote-Friendly (Travel Required) | San Francisco, CA",Yes,,2026-12-10T18:23:03-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5434691008
-Anthropic,greenhouse,Autonomous Systems Security Engineer,General,"Remote-Friendly (Travel Required) | San Francisco, CA",Yes,,2026-12-10T15:06:58-05:00,https://job-boards.greenhouse.io/anthropic/jobs/5462972008
 ElevenLabs,ashby,Strategic Account Executive - Netherlands,Revenue,Netherlands,Yes,,2026-12-10T14:33:33.845+00:00,https://jobs.ashbyhq.com/ElevenLabs/d2d1efed-213f-45f4-8e18-ba48eaf22020
 Notion,ashby,"Research Engineer, Notion Labs",Engineering,"San Francisco, California",Yes,,2026-12-09T21:42:33.618+00:00,https://jobs.ashbyhq.com/notion/f6181a34-210c-4b75-b7db-97042b76a8da
 Notion,ashby,"Data Scientist, Growth Marketing",Data Science,"San Francisco, California",Yes,,2026-12-09T16:53:24.008+00:00,https://jobs.ashbyhq.com/notion/a44f0b68-2840-4fe6-ab39-72fa3797ece4
@@ -309,7 +308,7 @@ Linear,ashby,"Account Executive, Enterprise",GTM,Singapore,Yes,,2026-10-06T00:55
 Linear,ashby,"Account Executive, Growth",GTM,Singapore,Yes,,2026-10-06T00:26:55.003+00:00,https://jobs.ashbyhq.com/linear/cb8e77a6-4316-45c6-ac8d-7ade980cd65e
 Linear,ashby,Production Designer,GTM,Europe,Yes,,2026-08-06T19:59:06.175+00:00,https://jobs.ashbyhq.com/linear/5b9997fd-7507-4437-8fd7-14178c99ab5d
 Linear,ashby,Production Designer,GTM,North America,Yes,,2026-08-06T19:59:03.067+00:00,https://jobs.ashbyhq.com/linear/b32de590-06ce-47d4-8994-66b936df908d
-Vercel,greenhouse,"Software Engineer, Trust & Safety",General,"Hybrid - San Francisco, New York City",No,,2026-12-29T16:08:24-05:00,https://job-boards.greenhouse.io/vercel/jobs/5649459004
+Vercel,greenhouse,"Software Engineer, Trust & Safety",General,"Hybrid - San Francisco, New York City",No,,2026-12-31T14:17:32-05:00,https://job-boards.greenhouse.io/vercel/jobs/5649459004
 Vercel,greenhouse,"Anti-Abuse Automation Engineer, Trust & Safety",General,Hybrid - San Francisco,No,,2026-12-29T16:07:29-05:00,https://job-boards.greenhouse.io/vercel/jobs/6308512004
 Discord,greenhouse,"Account Executive (Restaurants, CPG & Retail)",General,"Chicago, IL, Los Angeles, CA, New York, NY",No,,2026-12-23T17:38:20-05:00,https://job-boards.greenhouse.io/discord/jobs/8992991002
 Discord,greenhouse,"IT Ops Engineer, Networking",General,San Francisco Bay Area,No,,2026-12-22T19:49:52-05:00,https://job-boards.greenhouse.io/discord/jobs/8856460002
@@ -367,6 +366,7 @@ Vercel,greenhouse,"Software Engineer, Vercel Agent",General,Hybrid - New York Ci
 Vercel,greenhouse,"Software Engineer, CDN",General,"Hybrid - San Francisco, New York City",No,,2026-12-14T12:26:43-05:00,https://job-boards.greenhouse.io/vercel/jobs/5179639004
 Vercel,greenhouse,"Manager, Startup Sales - Install Base",General,"Hybrid - San Francisco, New York City, Austin",No,,2026-12-14T12:21:22-05:00,https://job-boards.greenhouse.io/vercel/jobs/6248603004
 Vercel,greenhouse,"Strategic Finance Manager, Product",General,Hybrid - San Francisco,No,,2026-12-14T12:04:44-05:00,https://job-boards.greenhouse.io/vercel/jobs/5855000004
+Vercel,greenhouse,"Software Engineer, Connect",General,Hybrid - San Francisco,No,,2026-12-14T11:54:25-05:00,https://job-boards.greenhouse.io/vercel/jobs/6242244004
 Discord,greenhouse,"Senior Manager, Developer Solutions",General,San Francisco Bay Area or New York Metropolitan Area,No,,2026-12-11T18:40:01-05:00,https://job-boards.greenhouse.io/discord/jobs/8950137002
 Discord,greenhouse,"Senior Manager, Critical Harms Programs",General,San Francisco Bay Area,No,,2026-12-10T21:23:26-05:00,https://job-boards.greenhouse.io/discord/jobs/8974495002
 Palantir,lever,Workplace Operations Lead,Core Operations,"New York, NY",No,,2026-12-09T16:13:22.364Z,https://jobs.lever.co/palantir/808cd495-76c2-4c64-b4e1-53d3681a6dfd

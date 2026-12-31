@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-31T10:59:25.205Z",
+  "generatedAt": "2026-12-31T21:24:38.079Z",
   "sourceCount": 16,
   "healthySources": 16,
   "totalJobs": 400,
-  "remoteCount": 285,
+  "remoteCount": 284,
   "salaryDisclosedCount": 109,
   "companies": [
     {
       "company": "Anthropic",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 735,
+      "totalAvailable": 736,
       "sampled": 25
     },
     {
@@ -24,7 +24,7 @@
       "company": "Vercel",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 81,
+      "totalAvailable": 80,
       "sampled": 25
     },
     {
@@ -38,14 +38,14 @@
       "company": "Databricks",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 684,
+      "totalAvailable": 683,
       "sampled": 25
     },
     {
       "company": "Cloudflare",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 533,
+      "totalAvailable": 531,
       "sampled": 25
     },
     {
@@ -73,7 +73,7 @@
       "company": "Perplexity",
       "ats": "ashby",
       "status": "OK",
-      "totalAvailable": 152,
+      "totalAvailable": 155,
       "sampled": 25
     },
     {
@@ -120,6 +120,42 @@
     }
   ],
   "jobs": [
+    {
+      "id": "ashby-perplexity-72c3d982-2a58-4ef0-8d1b-d9cbcb7f6539",
+      "company": "Perplexity",
+      "ats": "ashby",
+      "title": "Regional Sales Director, Enterprise Expansion",
+      "department": "Sales",
+      "location": "New York City",
+      "remote": true,
+      "compensation": "$400K – $450K • Offers Equity",
+      "postedAt": "2026-12-31T18:19:10.269+00:00",
+      "url": "https://jobs.ashbyhq.com/Perplexity/72c3d982-2a58-4ef0-8d1b-d9cbcb7f6539"
+    },
+    {
+      "id": "ashby-perplexity-2d9bdfe6-7dba-4888-a3ce-21b00b5b82de",
+      "company": "Perplexity",
+      "ats": "ashby",
+      "title": "Enterprise Account Manager",
+      "department": "Sales",
+      "location": "New York City",
+      "remote": true,
+      "compensation": "$200K – $370K • Offers Equity • Offers Commission",
+      "postedAt": "2026-12-31T18:18:00.793+00:00",
+      "url": "https://jobs.ashbyhq.com/Perplexity/2d9bdfe6-7dba-4888-a3ce-21b00b5b82de"
+    },
+    {
+      "id": "ashby-perplexity-02f2a323-29f1-4b87-a27f-50f809e61f89",
+      "company": "Perplexity",
+      "ats": "ashby",
+      "title": "Commercial Account Manager",
+      "department": "Sales",
+      "location": "New York City",
+      "remote": true,
+      "compensation": "$180K – $230K • Offers Equity",
+      "postedAt": "2026-12-31T18:16:27.265+00:00",
+      "url": "https://jobs.ashbyhq.com/Perplexity/02f2a323-29f1-4b87-a27f-50f809e61f89"
+    },
     {
       "id": "ashby-openai-f05882b9-9e4c-403a-84ce-3afc0a4c55ca",
       "company": "OpenAI",
@@ -985,42 +1021,6 @@
       "url": "https://jobs.ashbyhq.com/Perplexity/15829848-2f10-4130-9409-415bafe0a028"
     },
     {
-      "id": "ashby-perplexity-e148b984-eafe-48fa-a679-78a55d371f37",
-      "company": "Perplexity",
-      "ats": "ashby",
-      "title": "Enterprise Account Manager",
-      "department": "Sales",
-      "location": "San Francisco",
-      "remote": true,
-      "compensation": "$200K – $370K • Offers Equity • Offers Commission",
-      "postedAt": "2026-11-17T00:58:23.654+00:00",
-      "url": "https://jobs.ashbyhq.com/Perplexity/e148b984-eafe-48fa-a679-78a55d371f37"
-    },
-    {
-      "id": "ashby-perplexity-ba95ea8c-9aad-4152-925c-df08d6a90c0f",
-      "company": "Perplexity",
-      "ats": "ashby",
-      "title": "Strategic Sourcing Lead",
-      "department": "Finance",
-      "location": "San Francisco",
-      "remote": true,
-      "compensation": "$190K – $240K • Offers Equity",
-      "postedAt": "2026-11-16T17:43:57.110+00:00",
-      "url": "https://jobs.ashbyhq.com/Perplexity/ba95ea8c-9aad-4152-925c-df08d6a90c0f"
-    },
-    {
-      "id": "ashby-perplexity-4c316774-abea-47d9-b681-5fdc005e4229",
-      "company": "Perplexity",
-      "ats": "ashby",
-      "title": "Member of Technical Staff (Enterprise Security Engineer)",
-      "department": "Security",
-      "location": "San Francisco",
-      "remote": true,
-      "compensation": "$250K – $350K",
-      "postedAt": "2026-11-16T10:55:20.253+00:00",
-      "url": "https://jobs.ashbyhq.com/Perplexity/4c316774-abea-47d9-b681-5fdc005e4229"
-    },
-    {
       "id": "ashby-linear-eac7f181-d658-4943-9430-51bae2bcd110",
       "company": "Linear",
       "ats": "ashby",
@@ -1429,6 +1429,66 @@
       "url": "https://jobs.lever.co/zoox/336cf454-6cd2-4ebe-9bac-993c970dc6eb"
     },
     {
+      "id": "gh-anthropic-5390966008",
+      "company": "Anthropic",
+      "ats": "greenhouse",
+      "title": "Staff Software Engineer, GTM AI Engineering",
+      "department": "General",
+      "location": "Remote-Friendly (Travel-Required) | San Francisco, CA | Seattle, WA",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-31T14:41:56-05:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5390966008"
+    },
+    {
+      "id": "gh-anthropic-5183053008",
+      "company": "Anthropic",
+      "ats": "greenhouse",
+      "title": "Anthropic Fellows Program, The Anthropic Institute (Economics & Policy)",
+      "department": "General",
+      "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-31T14:39:45-05:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183053008"
+    },
+    {
+      "id": "gh-anthropic-5183051008",
+      "company": "Anthropic",
+      "ats": "greenhouse",
+      "title": "Anthropic Fellows Program, ML Systems & Reinforcement Learning",
+      "department": "General",
+      "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-31T13:59:39-05:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008"
+    },
+    {
+      "id": "gh-anthropic-5183044008",
+      "company": "Anthropic",
+      "ats": "greenhouse",
+      "title": "Anthropic Fellows Program, AI Safety & Security",
+      "department": "General",
+      "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-31T13:57:13-05:00",
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183044008"
+    },
+    {
+      "id": "gh-coinbase-8349028",
+      "company": "Coinbase",
+      "ats": "greenhouse",
+      "title": "Senior Software Engineer, Native Mobile - International",
+      "department": "General",
+      "location": "Remote - Singapore",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-31T12:49:54-05:00",
+      "url": "https://www.coinbase.com/careers/positions/8349028?gh_jid=8349028"
+    },
+    {
       "id": "gh-databricks-9004186002",
       "company": "Databricks",
       "ats": "greenhouse",
@@ -1487,18 +1547,6 @@
       "compensation": "",
       "postedAt": "2026-12-29T19:26:02-05:00",
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8415925?gh_jid=8415925"
-    },
-    {
-      "id": "gh-vercel-5788954004",
-      "company": "Vercel",
-      "ats": "greenhouse",
-      "title": "Software Engineer, Trust & Safety",
-      "department": "General",
-      "location": "Remote - United States",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-29T16:08:24-05:00",
-      "url": "https://job-boards.greenhouse.io/vercel/jobs/5788954004"
     },
     {
       "id": "ashby-elevenlabs-0a4415c0-d16e-4ae2-9e65-1c77f9dbdedf",
@@ -2233,18 +2281,6 @@
       "url": "https://boards.greenhouse.io/cloudflare/jobs/8472824?gh_jid=8472824"
     },
     {
-      "id": "gh-anthropic-5183044008",
-      "company": "Anthropic",
-      "ats": "greenhouse",
-      "title": "Anthropic Fellows Program, AI Safety & Security",
-      "department": "General",
-      "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-22T02:35:42-05:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183044008"
-    },
-    {
       "id": "ashby-notion-a944b470-18fc-4f78-985e-b1160d4cb882",
       "company": "Notion",
       "ats": "ashby",
@@ -2857,18 +2893,6 @@
       "url": "https://www.coinbase.com/careers/positions/8177619?gh_jid=8177619"
     },
     {
-      "id": "gh-coinbase-8088201",
-      "company": "Coinbase",
-      "ats": "greenhouse",
-      "title": "Senior Mobile Engineer, (iOS/Android)",
-      "department": "General",
-      "location": "Remote - USA",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-17T03:02:08-05:00",
-      "url": "https://www.coinbase.com/careers/positions/8088201?gh_jid=8088201"
-    },
-    {
       "id": "ashby-notion-7fd77861-6fe7-45ba-958a-97ebe33f642d",
       "company": "Notion",
       "ats": "ashby",
@@ -2975,30 +2999,6 @@
       "compensation": "",
       "postedAt": "2026-12-16T09:47:53-05:00",
       "url": "https://stripe.com/jobs/search?gh_jid=7584016"
-    },
-    {
-      "id": "gh-anthropic-5183051008",
-      "company": "Anthropic",
-      "ats": "greenhouse",
-      "title": "Anthropic Fellows Program, ML Systems & Reinforcement Learning",
-      "department": "General",
-      "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-16T03:10:06-05:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183051008"
-    },
-    {
-      "id": "gh-anthropic-5183053008",
-      "company": "Anthropic",
-      "ats": "greenhouse",
-      "title": "Anthropic Fellows Program, The Anthropic Institute (Economics & Policy)",
-      "department": "General",
-      "location": "London, UK; Ontario, CAN; Remote-Friendly, United States; San Francisco, CA",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-16T03:09:49-05:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5183053008"
     },
     {
       "id": "gh-cloudflare-8461146",
@@ -3323,18 +3323,6 @@
       "compensation": "",
       "postedAt": "2026-12-10T18:23:03-05:00",
       "url": "https://job-boards.greenhouse.io/anthropic/jobs/5434691008"
-    },
-    {
-      "id": "gh-anthropic-5462972008",
-      "company": "Anthropic",
-      "ats": "greenhouse",
-      "title": "Autonomous Systems Security Engineer",
-      "department": "General",
-      "location": "Remote-Friendly (Travel Required) | San Francisco, CA",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-10T15:06:58-05:00",
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5462972008"
     },
     {
       "id": "ashby-elevenlabs-d2d1efed-213f-45f4-8e18-ba48eaf22020",
@@ -3849,7 +3837,7 @@
       "location": "Hybrid - San Francisco, New York City",
       "remote": false,
       "compensation": "",
-      "postedAt": "2026-12-29T16:08:24-05:00",
+      "postedAt": "2026-12-31T14:17:32-05:00",
       "url": "https://job-boards.greenhouse.io/vercel/jobs/5649459004"
     },
     {
@@ -4535,6 +4523,18 @@
       "compensation": "",
       "postedAt": "2026-12-14T12:04:44-05:00",
       "url": "https://job-boards.greenhouse.io/vercel/jobs/5855000004"
+    },
+    {
+      "id": "gh-vercel-6242244004",
+      "company": "Vercel",
+      "ats": "greenhouse",
+      "title": "Software Engineer, Connect",
+      "department": "General",
+      "location": "Hybrid - San Francisco",
+      "remote": false,
+      "compensation": "",
+      "postedAt": "2026-12-14T11:54:25-05:00",
+      "url": "https://job-boards.greenhouse.io/vercel/jobs/6242244004"
     },
     {
       "id": "gh-discord-8950137002",
