@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T23:55:29.380Z",
+  "generatedAt": "2026-12-31T10:59:25.205Z",
   "sourceCount": 16,
   "healthySources": 16,
   "totalJobs": 400,
@@ -17,7 +17,7 @@
       "company": "Stripe",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 718,
+      "totalAvailable": 717,
       "sampled": 25
     },
     {
@@ -38,14 +38,14 @@
       "company": "Databricks",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 683,
+      "totalAvailable": 684,
       "sampled": 25
     },
     {
       "company": "Cloudflare",
       "ats": "greenhouse",
       "status": "OK",
-      "totalAvailable": 534,
+      "totalAvailable": 533,
       "sampled": 25
     },
     {
@@ -101,7 +101,7 @@
       "company": "Ramp",
       "ats": "ashby",
       "status": "OK",
-      "totalAvailable": 176,
+      "totalAvailable": 175,
       "sampled": 25
     },
     {
@@ -1429,6 +1429,18 @@
       "url": "https://jobs.lever.co/zoox/336cf454-6cd2-4ebe-9bac-993c970dc6eb"
     },
     {
+      "id": "gh-databricks-9004186002",
+      "company": "Databricks",
+      "ats": "greenhouse",
+      "title": "Manager - FDE (Forward Deployed Engineering)",
+      "department": "General",
+      "location": "Remote - India",
+      "remote": true,
+      "compensation": "",
+      "postedAt": "2026-12-30T21:54:37-05:00",
+      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=9004186002"
+    },
+    {
       "id": "gh-cloudflare-8415399",
       "company": "Cloudflare",
       "ats": "greenhouse",
@@ -2075,18 +2087,6 @@
       "compensation": "",
       "postedAt": "2026-12-22T19:34:46-05:00",
       "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8823788002"
-    },
-    {
-      "id": "gh-databricks-8811715002",
-      "company": "Databricks",
-      "ats": "greenhouse",
-      "title": "Senior Staff Security Assurance Engineer - Public Sector",
-      "department": "General",
-      "location": "Remote - Virginia; Remote - Washington D.C.; United States",
-      "remote": true,
-      "compensation": "",
-      "postedAt": "2026-12-22T19:27:06-05:00",
-      "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8811715002"
     },
     {
       "id": "gh-cloudflare-8335069",
